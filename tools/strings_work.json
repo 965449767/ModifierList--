@@ -1,0 +1,5897 @@
+[
+ {
+  "file": "modules/preferences.py",
+  "line": 440,
+  "col": 13,
+  "end_line": 440,
+  "end_col": 22,
+  "kind": "kwarg:name",
+  "text": "Sidebar"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 441,
+  "col": 20,
+  "end_line": 441,
+  "end_col": 52,
+  "kind": "kwarg:description",
+  "text": "Enable/disable the Sidebar tab"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 446,
+  "col": 13,
+  "end_line": 446,
+  "end_col": 32,
+  "kind": "kwarg:name",
+  "text": "Properties Editor"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 447,
+  "col": 20,
+  "end_line": 447,
+  "end_col": 61,
+  "kind": "kwarg:description",
+  "text": "Enable/disable inside Properties Editor"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 452,
+  "col": 17,
+  "end_line": 452,
+  "end_col": 23,
+  "kind": "enum",
+  "text": "List"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 453,
+  "col": 18,
+  "end_line": 453,
+  "end_col": 25,
+  "kind": "enum",
+  "text": "Stack"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 458,
+  "col": 13,
+  "end_line": 458,
+  "end_col": 38,
+  "kind": "kwarg:name",
+  "text": "Properties Editor Style"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 459,
+  "col": 20,
+  "end_line": 459,
+  "end_col": 67,
+  "kind": "kwarg:description",
+  "text": "Display modifiers inside Properties Editor as"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 463,
+  "col": 13,
+  "end_line": 463,
+  "end_col": 32,
+  "kind": "kwarg:name",
+  "text": "Search & Add Menu"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 464,
+  "col": 20,
+  "end_line": 464,
+  "end_col": 75,
+  "kind": "kwarg:description",
+  "text": "Show the search and menu bar in the Properties Editor"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 469,
+  "col": 13,
+  "end_line": 469,
+  "end_col": 29,
+  "kind": "kwarg:name",
+  "text": "Operations Bar"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 470,
+  "col": 20,
+  "end_line": 470,
+  "end_col": 79,
+  "kind": "kwarg:description",
+  "text": "Show the apply, copy and pin bar in the Properties Editor"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 475,
+  "col": 13,
+  "end_line": 475,
+  "end_col": 47,
+  "kind": "kwarg:name",
+  "text": "Classic Visibility Buttons Order"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 476,
+  "col": 20,
+  "end_line": 476,
+  "end_col": 83,
+  "kind": "kwarg:description",
+  "text": "Display show modifiers visibilty buttons in the classic order"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 483,
+  "col": 13,
+  "end_line": 483,
+  "end_col": 28,
+  "kind": "kwarg:name",
+  "text": "Sidebar Style"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 484,
+  "col": 20,
+  "end_line": 484,
+  "end_col": 61,
+  "kind": "kwarg:description",
+  "text": "Display modifiers inside the sidebar as"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 489,
+  "col": 13,
+  "end_line": 489,
+  "end_col": 26,
+  "kind": "kwarg:name",
+  "text": "Popup Style"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 490,
+  "col": 20,
+  "end_line": 490,
+  "end_col": 59,
+  "kind": "kwarg:description",
+  "text": "Display modifiers inside the popup as"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 494,
+  "col": 13,
+  "end_line": 494,
+  "end_col": 42,
+  "kind": "kwarg:name",
+  "text": "Keep Sidebar Panels Visible"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 495,
+  "col": 20,
+  "end_line": 495,
+  "end_col": 60,
+  "kind": "kwarg:description",
+  "text": "Keep the sidebar panels always visible"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 499,
+  "col": 13,
+  "end_line": 499,
+  "end_col": 31,
+  "kind": "kwarg:name",
+  "text": "Sidebar Category"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 510,
+  "col": 13,
+  "end_line": 510,
+  "end_col": 33,
+  "kind": "kwarg:name",
+  "text": "Favourites Per Row"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 511,
+  "col": 20,
+  "end_line": 511,
+  "end_col": 54,
+  "kind": "kwarg:description",
+  "text": "The number of favourites per row"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 516,
+  "col": 13,
+  "end_line": 516,
+  "end_col": 59,
+  "kind": "kwarg:name",
+  "text": "Auto Sort Favourites When Choosing From Menu"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 517,
+  "col": 20,
+  "end_line": 518,
+  "end_col": 65,
+  "kind": "kwarg:description",
+  "text": "Automatically sort favourite modifiers when choosing from the menu. Also removes empty slots between favourites"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 521,
+  "col": 44,
+  "end_line": 521,
+  "end_col": 70,
+  "kind": "kwarg:description",
+  "text": "Add a favourite modifier"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 522,
+  "col": 44,
+  "end_line": 522,
+  "end_col": 70,
+  "kind": "kwarg:description",
+  "text": "Add a favourite modifier"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 523,
+  "col": 44,
+  "end_line": 523,
+  "end_col": 70,
+  "kind": "kwarg:description",
+  "text": "Add a favourite modifier"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 524,
+  "col": 44,
+  "end_line": 524,
+  "end_col": 70,
+  "kind": "kwarg:description",
+  "text": "Add a favourite modifier"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 525,
+  "col": 44,
+  "end_line": 525,
+  "end_col": 70,
+  "kind": "kwarg:description",
+  "text": "Add a favourite modifier"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 526,
+  "col": 44,
+  "end_line": 526,
+  "end_col": 70,
+  "kind": "kwarg:description",
+  "text": "Add a favourite modifier"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 527,
+  "col": 44,
+  "end_line": 527,
+  "end_col": 70,
+  "kind": "kwarg:description",
+  "text": "Add a favourite modifier"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 528,
+  "col": 44,
+  "end_line": 528,
+  "end_col": 70,
+  "kind": "kwarg:description",
+  "text": "Add a favourite modifier"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 529,
+  "col": 44,
+  "end_line": 529,
+  "end_col": 70,
+  "kind": "kwarg:description",
+  "text": "Add a favourite modifier"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 530,
+  "col": 44,
+  "end_line": 530,
+  "end_col": 70,
+  "kind": "kwarg:description",
+  "text": "Add a favourite modifier"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 531,
+  "col": 44,
+  "end_line": 531,
+  "end_col": 70,
+  "kind": "kwarg:description",
+  "text": "Add a favourite modifier"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 532,
+  "col": 44,
+  "end_line": 532,
+  "end_col": 70,
+  "kind": "kwarg:description",
+  "text": "Add a favourite modifier"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 535,
+  "col": 13,
+  "end_line": 535,
+  "end_col": 39,
+  "kind": "kwarg:name",
+  "text": "Show Icons In Favourites"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 536,
+  "col": 20,
+  "end_line": 536,
+  "end_col": 61,
+  "kind": "kwarg:description",
+  "text": "Use icons in favourite modifier buttons"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 541,
+  "col": 13,
+  "end_line": 541,
+  "end_col": 47,
+  "kind": "kwarg:name",
+  "text": "Insert New Modifier After Active"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 542,
+  "col": 20,
+  "end_line": 544,
+  "end_col": 63,
+  "kind": "kwarg:description",
+  "text": "When adding a new modifier, insert it after the active one. \nHold Control to override this. (When off, the behaviour is reversed). \nNOTE: This is really slow on heavy meshes"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 548,
+  "col": 13,
+  "end_line": 548,
+  "end_col": 49,
+  "kind": "kwarg:name",
+  "text": "Disallow Applying Hidden Modifiers"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 549,
+  "col": 20,
+  "end_line": 550,
+  "end_col": 86,
+  "kind": "kwarg:description",
+  "text": "Disallow applying modifier's which are hidden in the viewport. \nHold Alt to override this. (When off, the behaviour is reversed)"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 554,
+  "col": 13,
+  "end_line": 554,
+  "end_col": 42,
+  "kind": "kwarg:name",
+  "text": "Always Show Use Pin To Last"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 555,
+  "col": 20,
+  "end_line": 555,
+  "end_col": 66,
+  "kind": "kwarg:description",
+  "text": "Always show the use pin to last option icons"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 565,
+  "col": 13,
+  "end_line": 565,
+  "end_col": 25,
+  "kind": "kwarg:name",
+  "text": "Icon Color"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 566,
+  "col": 20,
+  "end_line": 566,
+  "end_col": 55,
+  "kind": "kwarg:description",
+  "text": "Color of the addon's custom icons"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 571,
+  "col": 13,
+  "end_line": 571,
+  "end_col": 27,
+  "kind": "kwarg:name",
+  "text": "Reverse List"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 572,
+  "col": 20,
+  "end_line": 572,
+  "end_col": 64,
+  "kind": "kwarg:description",
+  "text": "Reverse the order of the list persistently"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 576,
+  "col": 13,
+  "end_line": 576,
+  "end_col": 35,
+  "kind": "kwarg:name",
+  "text": "Modifier Options Bar"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 577,
+  "col": 20,
+  "end_line": 578,
+  "end_col": 73,
+  "kind": "kwarg:description",
+  "text": "Hide the region which shows modifier name and display settings. The same settings are also inside the modifier list"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 582,
+  "col": 13,
+  "end_line": 582,
+  "end_col": 34,
+  "kind": "kwarg:name",
+  "text": "Confirmation Popups"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 583,
+  "col": 20,
+  "end_line": 584,
+  "end_col": 56,
+  "kind": "kwarg:description",
+  "text": "Show confirmation popups for Apply All Modifiers and Remove All Modifiers operators"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 589,
+  "col": 13,
+  "end_line": 589,
+  "end_col": 62,
+  "kind": "kwarg:name",
+  "text": "Batch Operators In Main Layout With Stack Style"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 590,
+  "col": 20,
+  "end_line": 591,
+  "end_col": 94,
+  "kind": "kwarg:description",
+  "text": "When using the stack layout, show the batch operators in the main layout in their own row. Otherwise they are located in the Modifier Extras popover"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 596,
+  "col": 18,
+  "end_line": 596,
+  "end_col": 25,
+  "kind": "enum",
+  "text": "Apply"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 597,
+  "col": 19,
+  "end_line": 597,
+  "end_col": 27,
+  "kind": "enum",
+  "text": "Remove"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 598,
+  "col": 30,
+  "end_line": 598,
+  "end_col": 49,
+  "kind": "enum",
+  "text": "Toggle visibility"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 602,
+  "col": 13,
+  "end_line": 602,
+  "end_col": 37,
+  "kind": "kwarg:name",
+  "text": "Show Info Messages For"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 603,
+  "col": 20,
+  "end_line": 603,
+  "end_col": 59,
+  "kind": "kwarg:description",
+  "text": "Show batch operator info messages for"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 610,
+  "col": 13,
+  "end_line": 610,
+  "end_col": 20,
+  "kind": "kwarg:name",
+  "text": "Width"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 611,
+  "col": 20,
+  "end_line": 611,
+  "end_col": 70,
+  "kind": "kwarg:description",
+  "text": "Width of the popup, excluding the navigation bar"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 617,
+  "col": 20,
+  "end_line": 617,
+  "end_col": 93,
+  "kind": "kwarg:description",
+  "text": "Default/min number of rows to display in the modifier list in the popup"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 622,
+  "col": 13,
+  "end_line": 622,
+  "end_col": 36,
+  "kind": "kwarg:name",
+  "text": "Use Dialog Type Popup"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 623,
+  "col": 20,
+  "end_line": 624,
+  "end_col": 24,
+  "kind": "kwarg:description",
+  "text": "Use a dialog type popup which doesn't close when you are not hovering over it"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 629,
+  "col": 13,
+  "end_line": 629,
+  "end_col": 50,
+  "kind": "kwarg:name",
+  "text": "Auto Parent Gizmos To Active Object"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 630,
+  "col": 20,
+  "end_line": 630,
+  "end_col": 82,
+  "kind": "kwarg:description",
+  "text": "Automatically parent gizmos to the active object on addition"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 634,
+  "col": 13,
+  "end_line": 634,
+  "end_col": 48,
+  "kind": "kwarg:name",
+  "text": "Match Gizmo Size To Active Object"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 635,
+  "col": 20,
+  "end_line": 637,
+  "end_col": 66,
+  "kind": "kwarg:description",
+  "text": "Automatically match the size of the gizmo to the largest dimension of the active object (before modifiers).\nNOTE: This can be a bit slow on heavy meshes"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 641,
+  "col": 13,
+  "end_line": 641,
+  "end_col": 34,
+  "kind": "kwarg:name",
+  "text": "Always Delete Gizmo"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 642,
+  "col": 20,
+  "end_line": 643,
+  "end_col": 83,
+  "kind": "kwarg:description",
+  "text": "Always delete the gizmo object when applying or removing a modifier. When off, the gizmo object is deleted only when holding shift"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 659,
+  "col": 23,
+  "end_line": 659,
+  "end_col": 80,
+  "kind": "kwarg:text",
+  "text": "Preferences are Auto Saved in the Blender Config Folder"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 671,
+  "col": 23,
+  "end_line": 671,
+  "end_col": 33,
+  "kind": "kwarg:text",
+  "text": "Show in:"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 679,
+  "col": 23,
+  "end_line": 679,
+  "end_col": 34,
+  "kind": "kwarg:text",
+  "text": "UI Style:"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 685,
+  "col": 23,
+  "end_line": 685,
+  "end_col": 42,
+  "kind": "kwarg:text",
+  "text": "Show UI Elements:"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 721,
+  "col": 29,
+  "end_line": 721,
+  "end_col": 47,
+  "kind": "kwarg:text",
+  "text": "Sidebar Category"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 732,
+  "col": 29,
+  "end_line": 732,
+  "end_col": 49,
+  "kind": "kwarg:text",
+  "text": "Favourites Per Row"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 751,
+  "col": 29,
+  "end_line": 751,
+  "end_col": 41,
+  "kind": "kwarg:text",
+  "text": "Icon Color"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 758,
+  "col": 29,
+  "end_line": 758,
+  "end_col": 35,
+  "kind": "kwarg:text",
+  "text": "Show"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 763,
+  "col": 29,
+  "end_line": 763,
+  "end_col": 53,
+  "kind": "kwarg:text",
+  "text": "Show Info Messages For"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 796,
+  "col": 27,
+  "end_line": 796,
+  "end_col": 34,
+  "kind": "kwarg:text",
+  "text": "Width"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 800,
+  "col": 27,
+  "end_line": 800,
+  "end_col": 61,
+  "kind": "kwarg:text",
+  "text": "Modifier List Default/Min Height"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 824,
+  "col": 63,
+  "end_line": 824,
+  "end_col": 82,
+  "kind": "kwarg:text",
+  "text": "Reset to Defaults"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 830,
+  "col": 31,
+  "end_line": 830,
+  "end_col": 71,
+  "kind": "kwarg:text",
+  "text": "Select a modifier to show defaults for"
+ },
+ {
+  "file": "modules/preferences.py",
+  "line": 834,
+  "col": 31,
+  "end_line": 834,
+  "end_col": 54,
+  "kind": "kwarg:text",
+  "text": "No supported settings"
+ },
+ {
+  "file": "modules/properties.py",
+  "line": 357,
+  "col": 31,
+  "end_line": 357,
+  "end_col": 37,
+  "kind": "kwarg:name",
+  "text": "Type"
+ },
+ {
+  "file": "modules/properties.py",
+  "line": 364,
+  "col": 31,
+  "end_line": 364,
+  "end_col": 37,
+  "kind": "kwarg:name",
+  "text": "Type"
+ },
+ {
+  "file": "modules/properties.py",
+  "line": 371,
+  "col": 31,
+  "end_line": 371,
+  "end_col": 37,
+  "kind": "kwarg:name",
+  "text": "Type"
+ },
+ {
+  "file": "modules/properties.py",
+  "line": 379,
+  "col": 31,
+  "end_line": 379,
+  "end_col": 37,
+  "kind": "kwarg:name",
+  "text": "Type"
+ },
+ {
+  "file": "modules/properties.py",
+  "line": 387,
+  "col": 31,
+  "end_line": 387,
+  "end_col": 37,
+  "kind": "kwarg:name",
+  "text": "Type"
+ },
+ {
+  "file": "modules/properties.py",
+  "line": 395,
+  "col": 31,
+  "end_line": 395,
+  "end_col": 37,
+  "kind": "kwarg:name",
+  "text": "Type"
+ },
+ {
+  "file": "modules/properties.py",
+  "line": 403,
+  "col": 31,
+  "end_line": 403,
+  "end_col": 37,
+  "kind": "kwarg:name",
+  "text": "Type"
+ },
+ {
+  "file": "modules/properties.py",
+  "line": 411,
+  "col": 31,
+  "end_line": 411,
+  "end_col": 37,
+  "kind": "kwarg:name",
+  "text": "Type"
+ },
+ {
+  "file": "modules/properties.py",
+  "line": 434,
+  "col": 13,
+  "end_line": 434,
+  "end_col": 44,
+  "kind": "kwarg:name",
+  "text": "Modifier to show defaults for"
+ },
+ {
+  "file": "modules/properties.py",
+  "line": 435,
+  "col": 20,
+  "end_line": 435,
+  "end_col": 85,
+  "kind": "kwarg:description",
+  "text": "Search for a modifier to show its customizable default settings"
+ },
+ {
+  "file": "modules/properties.py",
+  "line": 441,
+  "col": 13,
+  "end_line": 441,
+  "end_col": 34,
+  "kind": "kwarg:name",
+  "text": "Search for Modifier"
+ },
+ {
+  "file": "modules/properties.py",
+  "line": 443,
+  "col": 20,
+  "end_line": 443,
+  "end_col": 67,
+  "kind": "kwarg:description",
+  "text": "Search for a modifier and add it to the stack"
+ },
+ {
+  "file": "modules/properties.py",
+  "line": 453,
+  "col": 22,
+  "end_line": 453,
+  "end_col": 33,
+  "kind": "enum",
+  "text": "Modifiers"
+ },
+ {
+  "file": "modules/properties.py",
+  "line": 453,
+  "col": 35,
+  "end_line": 453,
+  "end_col": 46,
+  "kind": "enum",
+  "text": "Modifiers"
+ },
+ {
+  "file": "modules/properties.py",
+  "line": 454,
+  "col": 24,
+  "end_line": 454,
+  "end_col": 37,
+  "kind": "enum",
+  "text": "Object Data"
+ },
+ {
+  "file": "modules/properties.py",
+  "line": 454,
+  "col": 39,
+  "end_line": 454,
+  "end_col": 52,
+  "kind": "enum",
+  "text": "Object Data"
+ },
+ {
+  "file": "modules/properties.py",
+  "line": 455,
+  "col": 23,
+  "end_line": 455,
+  "end_col": 35,
+  "kind": "enum",
+  "text": "Attributes"
+ },
+ {
+  "file": "modules/properties.py",
+  "line": 455,
+  "col": 37,
+  "end_line": 455,
+  "end_col": 49,
+  "kind": "enum",
+  "text": "Attributes"
+ },
+ {
+  "file": "modules/properties.py",
+  "line": 459,
+  "col": 13,
+  "end_line": 459,
+  "end_col": 25,
+  "kind": "kwarg:name",
+  "text": "Popup Tabs"
+ },
+ {
+  "file": "modules/utils.py",
+  "line": 624,
+  "col": 34,
+  "end_line": 624,
+  "end_col": 58,
+  "kind": "report",
+  "text": "Deleted a gizmo object"
+ },
+ {
+  "file": "modules/operators/collection_objects_display_type_set.py",
+  "line": 8,
+  "col": 15,
+  "end_line": 8,
+  "end_col": 59,
+  "kind": "attr:bl_label",
+  "text": "Set Display Type For Objects In Collection"
+ },
+ {
+  "file": "modules/operators/collection_objects_display_type_set.py",
+  "line": 9,
+  "col": 21,
+  "end_line": 9,
+  "end_col": 71,
+  "kind": "attr:bl_description",
+  "text": "Set display type for the objects in a collection"
+ },
+ {
+  "file": "modules/operators/collection_objects_smooth_shading_set.py",
+  "line": 8,
+  "col": 15,
+  "end_line": 8,
+  "end_col": 61,
+  "kind": "attr:bl_label",
+  "text": "Set Smooth Shading For Objects In Collection"
+ },
+ {
+  "file": "modules/operators/collection_objects_smooth_shading_set.py",
+  "line": 9,
+  "col": 21,
+  "end_line": 9,
+  "end_col": 73,
+  "kind": "attr:bl_description",
+  "text": "Set smooth shading for the objects in a collection"
+ },
+ {
+  "file": "modules/operators/collection_select_objects.py",
+  "line": 8,
+  "col": 15,
+  "end_line": 8,
+  "end_col": 45,
+  "kind": "attr:bl_label",
+  "text": "Select Objects In Collection"
+ },
+ {
+  "file": "modules/operators/collection_select_objects.py",
+  "line": 9,
+  "col": 22,
+  "end_line": 11,
+  "end_col": 54,
+  "kind": "attr:bl_description",
+  "text": "Select the objects in a collection.\n\nHold shift to extend selection"
+ },
+ {
+  "file": "modules/operators/edit_mesh.py",
+  "line": 507,
+  "col": 15,
+  "end_line": 507,
+  "end_col": 32,
+  "kind": "attr:bl_label",
+  "text": "Clear edit mesh"
+ },
+ {
+  "file": "modules/operators/edit_mesh.py",
+  "line": 508,
+  "col": 21,
+  "end_line": 508,
+  "end_col": 47,
+  "kind": "attr:bl_description",
+  "text": "Clear edit mesh Modifier"
+ },
+ {
+  "file": "modules/operators/edit_mesh.py",
+  "line": 583,
+  "col": 15,
+  "end_line": 583,
+  "end_col": 26,
+  "kind": "attr:bl_label",
+  "text": "Edit Mesh"
+ },
+ {
+  "file": "modules/operators/edit_mesh.py",
+  "line": 584,
+  "col": 21,
+  "end_line": 587,
+  "end_col": 40,
+  "kind": "attr:bl_description",
+  "text": "Adds a Edit Mesh Modifier\n\n    Ctrl - Add after active modifier\n    Alt - Add to all selected objects"
+ },
+ {
+  "file": "modules/operators/edit_mesh.py",
+  "line": 411,
+  "col": 60,
+  "end_line": 411,
+  "end_col": 70,
+  "kind": "kwarg:name",
+  "text": "Geometry"
+ },
+ {
+  "file": "modules/operators/edit_mesh.py",
+  "line": 415,
+  "col": 62,
+  "end_line": 415,
+  "end_col": 72,
+  "kind": "kwarg:name",
+  "text": "Geometry"
+ },
+ {
+  "file": "modules/operators/edit_mesh.py",
+  "line": 425,
+  "col": 57,
+  "end_line": 425,
+  "end_col": 64,
+  "kind": "kwarg:name",
+  "text": "Index"
+ },
+ {
+  "file": "modules/operators/edit_mesh.py",
+  "line": 608,
+  "col": 35,
+  "end_line": 608,
+  "end_col": 59,
+  "kind": "report",
+  "text": "No active object found"
+ },
+ {
+  "file": "modules/operators/edit_mesh.py",
+  "line": 562,
+  "col": 47,
+  "end_line": 562,
+  "end_col": 71,
+  "kind": "report",
+  "text": "No mesh data was found"
+ },
+ {
+  "file": "modules/operators/edit_mesh.py",
+  "line": 635,
+  "col": 21,
+  "end_line": 635,
+  "end_col": 37,
+  "kind": "kwarg:name",
+  "text": "Edit Mesh Data"
+ },
+ {
+  "file": "modules/operators/geometry_nodes_attribute_search.py",
+  "line": 28,
+  "col": 15,
+  "end_line": 28,
+  "end_col": 33,
+  "kind": "attr:bl_label",
+  "text": "Attribute Search"
+ },
+ {
+  "file": "modules/operators/geometry_nodes_attribute_search.py",
+  "line": 29,
+  "col": 22,
+  "end_line": 29,
+  "end_col": 59,
+  "kind": "attr:bl_description",
+  "text": "Search attributes and vertex groups"
+ },
+ {
+  "file": "modules/operators/gizmo_object_add.py",
+  "line": 9,
+  "col": 15,
+  "end_line": 9,
+  "end_col": 26,
+  "kind": "attr:bl_label",
+  "text": "Add Gizmo"
+ },
+ {
+  "file": "modules/operators/gizmo_object_add.py",
+  "line": 10,
+  "col": 22,
+  "end_line": 17,
+  "end_col": 52,
+  "kind": "attr:bl_description",
+  "text": "Add a gizmo object to the modifier.\n\nPlacement:\nShift: 3D Cursor.\nCtrl: world origin.\nIf in Edit Mode and there is a selection: the average location of the selected elements.\nElse: active object's origin"
+ },
+ {
+  "file": "modules/operators/gizmo_object_add.py",
+  "line": 22,
+  "col": 17,
+  "end_line": 22,
+  "end_col": 23,
+  "kind": "enum",
+  "text": "None"
+ },
+ {
+  "file": "modules/operators/gizmo_object_add.py",
+  "line": 23,
+  "col": 19,
+  "end_line": 23,
+  "end_col": 30,
+  "kind": "enum",
+  "text": "3D Cursor"
+ },
+ {
+  "file": "modules/operators/gizmo_object_add.py",
+  "line": 24,
+  "col": 25,
+  "end_line": 24,
+  "end_col": 39,
+  "kind": "enum",
+  "text": "World Origin"
+ },
+ {
+  "file": "modules/operators/gizmo_object_add.py",
+  "line": 25,
+  "col": 19,
+  "end_line": 25,
+  "end_col": 34,
+  "kind": "enum",
+  "text": "Object Origin"
+ },
+ {
+  "file": "modules/operators/gizmo_object_child_set.py",
+  "line": 10,
+  "col": 15,
+  "end_line": 10,
+  "end_col": 46,
+  "kind": "attr:bl_label",
+  "text": "Parent Active Object To Gizmo"
+ },
+ {
+  "file": "modules/operators/gizmo_object_child_set.py",
+  "line": 11,
+  "col": 22,
+  "end_line": 11,
+  "end_col": 68,
+  "kind": "attr:bl_description",
+  "text": "Parent the active object to the gizmo object"
+ },
+ {
+  "file": "modules/operators/gizmo_object_child_set.py",
+  "line": 14,
+  "col": 29,
+  "end_line": 14,
+  "end_col": 36,
+  "kind": "kwarg:name",
+  "text": "Unset"
+ },
+ {
+  "file": "modules/operators/gizmo_object_delete.py",
+  "line": 9,
+  "col": 15,
+  "end_line": 9,
+  "end_col": 29,
+  "kind": "attr:bl_label",
+  "text": "Delete Gizmo"
+ },
+ {
+  "file": "modules/operators/gizmo_object_delete.py",
+  "line": 10,
+  "col": 22,
+  "end_line": 10,
+  "end_col": 47,
+  "kind": "attr:bl_description",
+  "text": "Delete the gizmo object"
+ },
+ {
+  "file": "modules/operators/gizmo_object_parent_set.py",
+  "line": 10,
+  "col": 15,
+  "end_line": 10,
+  "end_col": 46,
+  "kind": "attr:bl_label",
+  "text": "Parent Gizmo To Active Object"
+ },
+ {
+  "file": "modules/operators/gizmo_object_parent_set.py",
+  "line": 11,
+  "col": 22,
+  "end_line": 11,
+  "end_col": 68,
+  "kind": "attr:bl_description",
+  "text": "Parent the gizmo object to the active object"
+ },
+ {
+  "file": "modules/operators/gizmo_object_parent_set.py",
+  "line": 14,
+  "col": 29,
+  "end_line": 14,
+  "end_col": 36,
+  "kind": "kwarg:name",
+  "text": "Unset"
+ },
+ {
+  "file": "modules/operators/gizmo_object_reset_transform.py",
+  "line": 9,
+  "col": 15,
+  "end_line": 9,
+  "end_col": 42,
+  "kind": "attr:bl_label",
+  "text": "Reset Transform For Gizmo"
+ },
+ {
+  "file": "modules/operators/gizmo_object_reset_transform.py",
+  "line": 10,
+  "col": 21,
+  "end_line": 10,
+  "end_col": 59,
+  "kind": "attr:bl_description",
+  "text": "Reset transform for the gizmo object"
+ },
+ {
+  "file": "modules/operators/gizmo_object_toggle_visibility.py",
+  "line": 12,
+  "col": 15,
+  "end_line": 12,
+  "end_col": 47,
+  "kind": "attr:bl_label",
+  "text": "Toggle Gizmo Object Visibility"
+ },
+ {
+  "file": "modules/operators/gizmo_object_toggle_visibility.py",
+  "line": 13,
+  "col": 21,
+  "end_line": 13,
+  "end_col": 53,
+  "kind": "attr:bl_description",
+  "text": "Toggle gizmo object visibility"
+ },
+ {
+  "file": "modules/operators/lattice_toggle_editmode.py",
+  "line": 69,
+  "col": 15,
+  "end_line": 69,
+  "end_col": 41,
+  "kind": "attr:bl_label",
+  "text": "Toggle Lattice Edit Mode"
+ },
+ {
+  "file": "modules/operators/lattice_toggle_editmode.py",
+  "line": 70,
+  "col": 21,
+  "end_line": 70,
+  "end_col": 47,
+  "kind": "attr:bl_description",
+  "text": "Toggle lattice edit mode"
+ },
+ {
+  "file": "modules/operators/lattice_toggle_editmode_prop_editor.py",
+  "line": 76,
+  "col": 15,
+  "end_line": 76,
+  "end_col": 41,
+  "kind": "attr:bl_label",
+  "text": "Toggle Lattice Edit Mode"
+ },
+ {
+  "file": "modules/operators/lattice_toggle_editmode_prop_editor.py",
+  "line": 77,
+  "col": 21,
+  "end_line": 77,
+  "end_col": 47,
+  "kind": "attr:bl_description",
+  "text": "Toggle lattice edit mode"
+ },
+ {
+  "file": "modules/operators/modifier_add.py",
+  "line": 12,
+  "col": 15,
+  "end_line": 12,
+  "end_col": 29,
+  "kind": "attr:bl_label",
+  "text": "Add Modifier"
+ },
+ {
+  "file": "modules/operators/modifier_add.py",
+  "line": 13,
+  "col": 22,
+  "end_line": 21,
+  "end_col": 70,
+  "kind": "attr:bl_description",
+  "text": "Hold shift to add the modifier with a gizmo object (for certain modifiers).\n\nPlacement:\nCtrl: world origin.\nIf in Edit Mode and there is a selection: the average location of the selected elements.\nElse: active object's origin. \n\nAlt: add the modifier on all selected objects."
+ },
+ {
+  "file": "modules/operators/modifier_add.py",
+  "line": 26,
+  "col": 36,
+  "end_line": 26,
+  "end_col": 50,
+  "kind": "kwarg:name",
+  "text": "After Active"
+ },
+ {
+  "file": "modules/operators/modifier_add.py",
+  "line": 80,
+  "col": 69,
+  "end_line": 80,
+  "end_col": 78,
+  "kind": "report",
+  "text": "Error: "
+ },
+ {
+  "file": "modules/operators/modifier_apply.py",
+  "line": 21,
+  "col": 15,
+  "end_line": 21,
+  "end_col": 38,
+  "kind": "attr:bl_label",
+  "text": "Apply Modifier Dialog"
+ },
+ {
+  "file": "modules/operators/modifier_apply.py",
+  "line": 63,
+  "col": 15,
+  "end_line": 63,
+  "end_col": 31,
+  "kind": "attr:bl_label",
+  "text": "Apply Modifier"
+ },
+ {
+  "file": "modules/operators/modifier_apply.py",
+  "line": 64,
+  "col": 22,
+  "end_line": 66,
+  "end_col": 82,
+  "kind": "attr:bl_description",
+  "text": "Apply modifier and remove from the stack.\n\nHold shift to also delete its gizmo object (if it has one)"
+ },
+ {
+  "file": "modules/operators/modifier_apply.py",
+  "line": 265,
+  "col": 15,
+  "end_line": 265,
+  "end_col": 31,
+  "kind": "attr:bl_label",
+  "text": "Apply Modifier"
+ },
+ {
+  "file": "modules/operators/modifier_apply.py",
+  "line": 266,
+  "col": 22,
+  "end_line": 268,
+  "end_col": 82,
+  "kind": "attr:bl_description",
+  "text": "Apply modifier and remove from the stack.\n\nHold shift to also delete its gizmo object (if it has one)"
+ },
+ {
+  "file": "modules/operators/modifier_apply.py",
+  "line": 275,
+  "col": 15,
+  "end_line": 275,
+  "end_col": 44,
+  "kind": "attr:bl_label",
+  "text": "Apply Modifier As Shape Key"
+ },
+ {
+  "file": "modules/operators/modifier_apply.py",
+  "line": 276,
+  "col": 22,
+  "end_line": 278,
+  "end_col": 82,
+  "kind": "attr:bl_description",
+  "text": "Apply modifier as a shape key and remove from the stack.\n\nHold shift to also delete its gizmo object (if it has one)"
+ },
+ {
+  "file": "modules/operators/modifier_apply.py",
+  "line": 285,
+  "col": 15,
+  "end_line": 285,
+  "end_col": 43,
+  "kind": "attr:bl_label",
+  "text": "Save Modifier As Shape Key"
+ },
+ {
+  "file": "modules/operators/modifier_apply.py",
+  "line": 286,
+  "col": 21,
+  "end_line": 286,
+  "end_col": 81,
+  "kind": "attr:bl_description",
+  "text": "Apply modifier as a new shape key and keep it in the stack"
+ },
+ {
+  "file": "modules/operators/modifier_apply.py",
+  "line": 70,
+  "col": 17,
+  "end_line": 70,
+  "end_col": 23,
+  "kind": "enum",
+  "text": "None"
+ },
+ {
+  "file": "modules/operators/modifier_apply.py",
+  "line": 71,
+  "col": 28,
+  "end_line": 71,
+  "end_col": 45,
+  "kind": "enum",
+  "text": "Apply To Single"
+ },
+ {
+  "file": "modules/operators/modifier_apply.py",
+  "line": 72,
+  "col": 25,
+  "end_line": 72,
+  "end_col": 39,
+  "kind": "enum",
+  "text": "Apply To All"
+ },
+ {
+  "file": "modules/operators/modifier_apply.py",
+  "line": 49,
+  "col": 26,
+  "end_line": 49,
+  "end_col": 97,
+  "kind": "kwarg:text",
+  "text": "Object's data is used by multiple objects. What would you like to do?"
+ },
+ {
+  "file": "modules/operators/modifier_apply.py",
+  "line": 53,
+  "col": 48,
+  "end_line": 53,
+  "end_col": 90,
+  "kind": "kwarg:text",
+  "text": "Apply To Active Object Only (Break Link)"
+ },
+ {
+  "file": "modules/operators/modifier_apply.py",
+  "line": 56,
+  "col": 48,
+  "end_line": 56,
+  "end_col": 70,
+  "kind": "kwarg:text",
+  "text": "Apply To All Objects"
+ },
+ {
+  "file": "modules/operators/modifier_apply.py",
+  "line": 152,
+  "col": 34,
+  "end_line": 152,
+  "end_col": 97,
+  "kind": "report",
+  "text": "Applied modifier was not first, result may not be as expected"
+ },
+ {
+  "file": "modules/operators/modifier_apply.py",
+  "line": 241,
+  "col": 34,
+  "end_line": 242,
+  "end_col": 56,
+  "kind": "report",
+  "text": "Applied modifier only changed CV points, not tessellated/bevel vertices"
+ },
+ {
+  "file": "modules/operators/modifier_apply.py",
+  "line": 175,
+  "col": 38,
+  "end_line": 175,
+  "end_col": 85,
+  "kind": "report",
+  "text": "Modifier is hidden in viewport, skipped apply"
+ },
+ {
+  "file": "modules/operators/modifier_apply.py",
+  "line": 46,
+  "col": 30,
+  "end_line": 46,
+  "end_col": 36,
+  "kind": "kwarg:text",
+  "text": "Done"
+ },
+ {
+  "file": "modules/operators/modifier_bake.py",
+  "line": 9,
+  "col": 15,
+  "end_line": 9,
+  "end_col": 21,
+  "kind": "attr:bl_label",
+  "text": "Bake"
+ },
+ {
+  "file": "modules/operators/modifier_bake.py",
+  "line": 10,
+  "col": 22,
+  "end_line": 10,
+  "end_col": 38,
+  "kind": "attr:bl_description",
+  "text": "bake modifiers"
+ },
+ {
+  "file": "modules/operators/modifier_bake.py",
+  "line": 14,
+  "col": 30,
+  "end_line": 14,
+  "end_col": 39,
+  "kind": "kwarg:name",
+  "text": "Bake_ID"
+ },
+ {
+  "file": "modules/operators/modifier_bake.py",
+  "line": 34,
+  "col": 35,
+  "end_line": 35,
+  "end_col": 65,
+  "kind": "report",
+  "text": "Save the file first to bake to disk with a relative path, or set Bake Target to Packed"
+ },
+ {
+  "file": "modules/operators/modifier_copy.py",
+  "line": 13,
+  "col": 15,
+  "end_line": 13,
+  "end_col": 30,
+  "kind": "attr:bl_label",
+  "text": "Copy Modifier"
+ },
+ {
+  "file": "modules/operators/modifier_copy.py",
+  "line": 14,
+  "col": 21,
+  "end_line": 14,
+  "end_col": 75,
+  "kind": "attr:bl_description",
+  "text": "Duplicate modifier at the same position in the stack"
+ },
+ {
+  "file": "modules/operators/modifier_copy.py",
+  "line": 68,
+  "col": 49,
+  "end_line": 68,
+  "end_col": 75,
+  "kind": "report",
+  "text": "No Modifier in Clipboard"
+ },
+ {
+  "file": "modules/operators/modifier_copy.py",
+  "line": 74,
+  "col": 42,
+  "end_line": 74,
+  "end_col": 61,
+  "kind": "report",
+  "text": "Copied Modifier: "
+ },
+ {
+  "file": "modules/operators/modifier_copy.py",
+  "line": 65,
+  "col": 146,
+  "end_line": 65,
+  "end_col": 183,
+  "kind": "report",
+  "text": " does not Exist or has changed Name"
+ },
+ {
+  "file": "modules/operators/modifier_copy.py",
+  "line": 58,
+  "col": 54,
+  "end_line": 58,
+  "end_col": 73,
+  "kind": "report",
+  "text": "Pasted Modifier: "
+ },
+ {
+  "file": "modules/operators/modifier_copy.py",
+  "line": 61,
+  "col": 150,
+  "end_line": 61,
+  "end_col": 187,
+  "kind": "report",
+  "text": " does not Exist or has changed Name"
+ },
+ {
+  "file": "modules/operators/modifier_copy.py",
+  "line": 65,
+  "col": 104,
+  "end_line": 65,
+  "end_col": 117,
+  "kind": "report",
+  "text": " - Object: "
+ },
+ {
+  "file": "modules/operators/modifier_copy.py",
+  "line": 65,
+  "col": 53,
+  "end_line": 65,
+  "end_col": 80,
+  "kind": "report",
+  "text": "Pasted Failed: Modifier: "
+ },
+ {
+  "file": "modules/operators/modifier_copy.py",
+  "line": 61,
+  "col": 108,
+  "end_line": 61,
+  "end_col": 121,
+  "kind": "report",
+  "text": " - Object: "
+ },
+ {
+  "file": "modules/operators/modifier_copy.py",
+  "line": 61,
+  "col": 57,
+  "end_line": 61,
+  "end_col": 84,
+  "kind": "report",
+  "text": "Pasted Failed: Modifier: "
+ },
+ {
+  "file": "modules/operators/modifier_list_mouse_hover_op.py",
+  "line": 10,
+  "col": 15,
+  "end_line": 10,
+  "end_col": 53,
+  "kind": "attr:bl_label",
+  "text": "Apply/Remove Modifier on Mouse Hover"
+ },
+ {
+  "file": "modules/operators/modifier_menu.py",
+  "line": 10,
+  "col": 15,
+  "end_line": 10,
+  "end_col": 39,
+  "kind": "attr:bl_label",
+  "text": "Add Modifier from Menu"
+ },
+ {
+  "file": "modules/operators/modifier_menu.py",
+  "line": 11,
+  "col": 21,
+  "end_line": 11,
+  "end_col": 84,
+  "kind": "attr:bl_description",
+  "text": "Open the modifier menu to add a modifier to the active object"
+ },
+ {
+  "file": "modules/operators/modifier_move_down.py",
+  "line": 12,
+  "col": 15,
+  "end_line": 12,
+  "end_col": 30,
+  "kind": "attr:bl_label",
+  "text": "Move Modifier"
+ },
+ {
+  "file": "modules/operators/modifier_move_down.py",
+  "line": 13,
+  "col": 22,
+  "end_line": 17,
+  "end_col": 66,
+  "kind": "attr:bl_description",
+  "text": "Move modifier up/down in the stack.\n\nHold Shift to move it to the top/bottom\nHold Alt to do it for all selected objects"
+ },
+ {
+  "file": "modules/operators/modifier_move_down.py",
+  "line": 20,
+  "col": 35,
+  "end_line": 20,
+  "end_col": 48,
+  "kind": "kwarg:name",
+  "text": "Move to End"
+ },
+ {
+  "file": "modules/operators/modifier_move_down.py",
+  "line": 21,
+  "col": 40,
+  "end_line": 21,
+  "end_col": 62,
+  "kind": "kwarg:name",
+  "text": "Use Selected Objects"
+ },
+ {
+  "file": "modules/operators/modifier_move_up.py",
+  "line": 12,
+  "col": 15,
+  "end_line": 12,
+  "end_col": 30,
+  "kind": "attr:bl_label",
+  "text": "Move Modifier"
+ },
+ {
+  "file": "modules/operators/modifier_move_up.py",
+  "line": 13,
+  "col": 22,
+  "end_line": 17,
+  "end_col": 66,
+  "kind": "attr:bl_description",
+  "text": "Move modifier up/down in the stack.\n\nHold Shift to move it to the top/bottom\nHold Alt to do it for all selected objects"
+ },
+ {
+  "file": "modules/operators/modifier_move_up.py",
+  "line": 20,
+  "col": 37,
+  "end_line": 20,
+  "end_col": 52,
+  "kind": "kwarg:name",
+  "text": "Move to Start"
+ },
+ {
+  "file": "modules/operators/modifier_move_up.py",
+  "line": 21,
+  "col": 40,
+  "end_line": 21,
+  "end_col": 62,
+  "kind": "kwarg:name",
+  "text": "Use Selected Objects"
+ },
+ {
+  "file": "modules/operators/modifier_remove.py",
+  "line": 20,
+  "col": 15,
+  "end_line": 20,
+  "end_col": 32,
+  "kind": "attr:bl_label",
+  "text": "Remove Modifier"
+ },
+ {
+  "file": "modules/operators/modifier_remove.py",
+  "line": 21,
+  "col": 22,
+  "end_line": 23,
+  "end_col": 81,
+  "kind": "attr:bl_description",
+  "text": "Remove modifier from the active object.\n\nHold shift to also delete its gizmo object (if it has one)"
+ },
+ {
+  "file": "modules/operators/modifier_search.py",
+  "line": 53,
+  "col": 15,
+  "end_line": 53,
+  "end_col": 41,
+  "kind": "attr:bl_label",
+  "text": "Add Modifier from Search"
+ },
+ {
+  "file": "modules/operators/modifier_search.py",
+  "line": 54,
+  "col": 21,
+  "end_line": 54,
+  "end_col": 77,
+  "kind": "attr:bl_description",
+  "text": "Search for a modifier and add it to the active object."
+ },
+ {
+  "file": "modules/operators/object_apply_all_modifiers.py",
+  "line": 23,
+  "col": 15,
+  "end_line": 23,
+  "end_col": 43,
+  "kind": "attr:bl_label",
+  "text": "Apply All Modifiers Dialog"
+ },
+ {
+  "file": "modules/operators/object_apply_all_modifiers.py",
+  "line": 71,
+  "col": 15,
+  "end_line": 71,
+  "end_col": 36,
+  "kind": "attr:bl_label",
+  "text": "Apply All Modifiers"
+ },
+ {
+  "file": "modules/operators/object_apply_all_modifiers.py",
+  "line": 72,
+  "col": 21,
+  "end_line": 72,
+  "end_col": 68,
+  "kind": "attr:bl_description",
+  "text": "Apply all modifiers of the selected object(s)"
+ },
+ {
+  "file": "modules/operators/object_apply_all_modifiers.py",
+  "line": 76,
+  "col": 17,
+  "end_line": 76,
+  "end_col": 23,
+  "kind": "enum",
+  "text": "None"
+ },
+ {
+  "file": "modules/operators/object_apply_all_modifiers.py",
+  "line": 77,
+  "col": 28,
+  "end_line": 77,
+  "end_col": 45,
+  "kind": "enum",
+  "text": "Apply To Single"
+ },
+ {
+  "file": "modules/operators/object_apply_all_modifiers.py",
+  "line": 78,
+  "col": 25,
+  "end_line": 78,
+  "end_col": 39,
+  "kind": "enum",
+  "text": "Apply To All"
+ },
+ {
+  "file": "modules/operators/object_apply_all_modifiers.py",
+  "line": 43,
+  "col": 26,
+  "end_line": 44,
+  "end_col": 54,
+  "kind": "kwarg:text",
+  "text": "Active object's data is used by multiple objects. What would you like to do?"
+ },
+ {
+  "file": "modules/operators/object_apply_all_modifiers.py",
+  "line": 48,
+  "col": 48,
+  "end_line": 48,
+  "end_col": 90,
+  "kind": "kwarg:text",
+  "text": "Apply To Active Object Only (Break Link)"
+ },
+ {
+  "file": "modules/operators/object_apply_all_modifiers.py",
+  "line": 51,
+  "col": 48,
+  "end_line": 51,
+  "end_col": 70,
+  "kind": "kwarg:text",
+  "text": "Apply To All Objects"
+ },
+ {
+  "file": "modules/operators/object_apply_all_modifiers.py",
+  "line": 212,
+  "col": 34,
+  "end_line": 212,
+  "end_col": 62,
+  "kind": "report",
+  "text": "No objects with local data"
+ },
+ {
+  "file": "modules/operators/object_apply_all_modifiers.py",
+  "line": 228,
+  "col": 34,
+  "end_line": 229,
+  "end_col": 70,
+  "kind": "report",
+  "text": "Some modifier(s) couldn't be applied. Check the system console for a list of the objects."
+ },
+ {
+  "file": "modules/operators/object_apply_all_modifiers.py",
+  "line": 40,
+  "col": 30,
+  "end_line": 40,
+  "end_col": 36,
+  "kind": "kwarg:text",
+  "text": "Done"
+ },
+ {
+  "file": "modules/operators/object_apply_all_modifiers.py",
+  "line": 59,
+  "col": 30,
+  "end_line": 60,
+  "end_col": 44,
+  "kind": "kwarg:text",
+  "text": "In order to apply all modifiers of all objects, first make their data unique."
+ },
+ {
+  "file": "modules/operators/object_apply_all_modifiers.py",
+  "line": 215,
+  "col": 34,
+  "end_line": 215,
+  "end_col": 57,
+  "kind": "report",
+  "text": "No modifiers to apply"
+ },
+ {
+  "file": "modules/operators/object_apply_all_modifiers.py",
+  "line": 218,
+  "col": 34,
+  "end_line": 218,
+  "end_col": 63,
+  "kind": "report",
+  "text": "No local modifiers to apply"
+ },
+ {
+  "file": "modules/operators/object_pin.py",
+  "line": 8,
+  "col": 15,
+  "end_line": 8,
+  "end_col": 27,
+  "kind": "attr:bl_label",
+  "text": "Pin Object"
+ },
+ {
+  "file": "modules/operators/object_pin.py",
+  "line": 9,
+  "col": 21,
+  "end_line": 9,
+  "end_col": 43,
+  "kind": "attr:bl_description",
+  "text": "Pin/unpin the object"
+ },
+ {
+  "file": "modules/operators/object_remove_all_modifiers.py",
+  "line": 17,
+  "col": 15,
+  "end_line": 17,
+  "end_col": 37,
+  "kind": "attr:bl_label",
+  "text": "Remove All Modifiers"
+ },
+ {
+  "file": "modules/operators/object_remove_all_modifiers.py",
+  "line": 18,
+  "col": 21,
+  "end_line": 18,
+  "end_col": 71,
+  "kind": "attr:bl_description",
+  "text": "Remove all modifiers from the selected object(s)"
+ },
+ {
+  "file": "modules/operators/object_remove_all_modifiers.py",
+  "line": 65,
+  "col": 38,
+  "end_line": 65,
+  "end_col": 68,
+  "kind": "report",
+  "text": "No local modifiers to remove"
+ },
+ {
+  "file": "modules/operators/object_remove_all_modifiers.py",
+  "line": 67,
+  "col": 38,
+  "end_line": 67,
+  "end_col": 62,
+  "kind": "report",
+  "text": "No modifiers to remove"
+ },
+ {
+  "file": "modules/operators/object_select.py",
+  "line": 8,
+  "col": 15,
+  "end_line": 8,
+  "end_col": 30,
+  "kind": "attr:bl_label",
+  "text": "Select Object"
+ },
+ {
+  "file": "modules/operators/object_select.py",
+  "line": 9,
+  "col": 22,
+  "end_line": 11,
+  "end_col": 54,
+  "kind": "attr:bl_description",
+  "text": "Select object.\n\nHold shift to extend selection"
+ },
+ {
+  "file": "modules/operators/object_show_references_popup.py",
+  "line": 59,
+  "col": 15,
+  "end_line": 59,
+  "end_col": 34,
+  "kind": "attr:bl_label",
+  "text": "Object References"
+ },
+ {
+  "file": "modules/operators/object_show_references_popup.py",
+  "line": 156,
+  "col": 15,
+  "end_line": 156,
+  "end_col": 32,
+  "kind": "attr:bl_label",
+  "text": "Unparent Object"
+ },
+ {
+  "file": "modules/operators/object_show_references_popup.py",
+  "line": 82,
+  "col": 23,
+  "end_line": 82,
+  "end_col": 35,
+  "kind": "kwarg:text",
+  "text": "Modifiers:"
+ },
+ {
+  "file": "modules/operators/object_show_references_popup.py",
+  "line": 73,
+  "col": 30,
+  "end_line": 73,
+  "end_col": 55,
+  "kind": "kwarg:text",
+  "text": "No active object found."
+ },
+ {
+  "file": "modules/operators/object_show_references_popup.py",
+  "line": 84,
+  "col": 27,
+  "end_line": 84,
+  "end_col": 49,
+  "kind": "kwarg:text",
+  "text": "No references found."
+ },
+ {
+  "file": "modules/operators/object_show_references_popup.py",
+  "line": 124,
+  "col": 27,
+  "end_line": 124,
+  "end_col": 38,
+  "kind": "kwarg:text",
+  "text": "Children:"
+ },
+ {
+  "file": "modules/operators/object_show_references_popup.py",
+  "line": 141,
+  "col": 27,
+  "end_line": 141,
+  "end_col": 41,
+  "kind": "kwarg:text",
+  "text": "Parented To:"
+ },
+ {
+  "file": "modules/operators/object_show_references_popup.py",
+  "line": 97,
+  "col": 50,
+  "end_line": 97,
+  "end_col": 58,
+  "kind": "kwarg:text",
+  "text": "Select"
+ },
+ {
+  "file": "modules/operators/object_show_references_popup.py",
+  "line": 134,
+  "col": 54,
+  "end_line": 134,
+  "end_col": 62,
+  "kind": "kwarg:text",
+  "text": "Select"
+ },
+ {
+  "file": "modules/operators/object_show_references_popup.py",
+  "line": 151,
+  "col": 54,
+  "end_line": 151,
+  "end_col": 62,
+  "kind": "kwarg:text",
+  "text": "Select"
+ },
+ {
+  "file": "modules/operators/object_show_references_popup.py",
+  "line": 106,
+  "col": 64,
+  "end_line": 106,
+  "end_col": 79,
+  "kind": "kwarg:text",
+  "text": "Show Viewport"
+ },
+ {
+  "file": "modules/operators/object_smooth_shading_set.py",
+  "line": 8,
+  "col": 15,
+  "end_line": 8,
+  "end_col": 35,
+  "kind": "attr:bl_label",
+  "text": "Set Smooth Shading"
+ },
+ {
+  "file": "modules/operators/object_smooth_shading_set.py",
+  "line": 9,
+  "col": 21,
+  "end_line": 9,
+  "end_col": 41,
+  "kind": "attr:bl_description",
+  "text": "Set smooth shading"
+ },
+ {
+  "file": "modules/operators/object_sync_active_modifier_between_instances.py",
+  "line": 9,
+  "col": 15,
+  "end_line": 9,
+  "end_col": 62,
+  "kind": "attr:bl_label",
+  "text": "Synchronize Active Modifier Between Instances"
+ },
+ {
+  "file": "modules/operators/object_sync_active_modifier_between_instances.py",
+  "line": 10,
+  "col": 22,
+  "end_line": 11,
+  "end_col": 61,
+  "kind": "attr:bl_description",
+  "text": "Synchronize the active modifier between instances based on the active object and the modifier name and type"
+ },
+ {
+  "file": "modules/operators/object_sync_active_modifier_between_instances.py",
+  "line": 86,
+  "col": 34,
+  "end_line": 86,
+  "end_col": 76,
+  "kind": "report",
+  "text": "Modifer already in sync on all instances"
+ },
+ {
+  "file": "modules/operators/object_sync_active_modifier_between_instances.py",
+  "line": 98,
+  "col": 34,
+  "end_line": 98,
+  "end_col": 76,
+  "kind": "report",
+  "text": "Synchronized a modifier on all instances"
+ },
+ {
+  "file": "modules/operators/object_sync_active_modifier_between_instances.py",
+  "line": 100,
+  "col": 34,
+  "end_line": 100,
+  "end_col": 77,
+  "kind": "report",
+  "text": "Synchronized a modifier on some instances"
+ },
+ {
+  "file": "modules/operators/object_sync_active_modifier_between_instances.py",
+  "line": 89,
+  "col": 35,
+  "end_line": 89,
+  "end_col": 78,
+  "kind": "report",
+  "text": "No instance has a synchronizable modifier"
+ },
+ {
+  "file": "modules/operators/object_sync_active_modifier_between_instances.py",
+  "line": 93,
+  "col": 24,
+  "end_line": 93,
+  "end_col": 97,
+  "kind": "report",
+  "text": "Modifer already in sync on all instances that have a synchronizable one"
+ },
+ {
+  "file": "modules/operators/object_sync_all_modifiers_between_instances.py",
+  "line": 9,
+  "col": 15,
+  "end_line": 9,
+  "end_col": 60,
+  "kind": "attr:bl_label",
+  "text": "Synchronize All Modifiers Between Instances"
+ },
+ {
+  "file": "modules/operators/object_sync_all_modifiers_between_instances.py",
+  "line": 10,
+  "col": 21,
+  "end_line": 10,
+  "end_col": 93,
+  "kind": "attr:bl_description",
+  "text": "Synchronize all modifiers between instances based on the active object"
+ },
+ {
+  "file": "modules/operators/object_sync_all_modifiers_between_instances.py",
+  "line": 65,
+  "col": 30,
+  "end_line": 65,
+  "end_col": 54,
+  "kind": "report",
+  "text": "Synchronized modifiers"
+ },
+ {
+  "file": "modules/operators/object_sync_all_modifiers_between_instances.py",
+  "line": 62,
+  "col": 34,
+  "end_line": 62,
+  "end_col": 61,
+  "kind": "report",
+  "text": "Modifiers already in sync"
+ },
+ {
+  "file": "modules/operators/object_toggle_all_modifier_panels.py",
+  "line": 14,
+  "col": 15,
+  "end_line": 14,
+  "end_col": 43,
+  "kind": "attr:bl_label",
+  "text": "Toggle All Modifier Panels"
+ },
+ {
+  "file": "modules/operators/object_toggle_all_modifier_panels.py",
+  "line": 15,
+  "col": 21,
+  "end_line": 15,
+  "end_col": 53,
+  "kind": "attr:bl_description",
+  "text": "Open/close all modifier panels"
+ },
+ {
+  "file": "modules/operators/object_toggle_all_modifiers.py",
+  "line": 23,
+  "col": 15,
+  "end_line": 23,
+  "end_col": 51,
+  "kind": "attr:bl_label",
+  "text": "Toggle Visibility Of All Modifiers"
+ },
+ {
+  "file": "modules/operators/object_toggle_all_modifiers.py",
+  "line": 24,
+  "col": 21,
+  "end_line": 28,
+  "end_col": 3,
+  "kind": "attr:bl_description",
+  "text": "Toggle the visibility of all modifiers of the selected object(s). \nThe active object must have modifiers.\"\n\nHold Shift to toggle modifiers based on current viewport on state.\n"
+ },
+ {
+  "file": "modules/operators/object_toggle_all_modifiers.py",
+  "line": 31,
+  "col": 43,
+  "end_line": 31,
+  "end_col": 64,
+  "kind": "kwarg:name",
+  "text": "Only Toggle Visible"
+ },
+ {
+  "file": "modules/operators/object_toggle_view_layer_visibility.py",
+  "line": 8,
+  "col": 15,
+  "end_line": 8,
+  "end_col": 34,
+  "kind": "attr:bl_label",
+  "text": "Toggle Visibility"
+ },
+ {
+  "file": "modules/operators/object_toggle_view_layer_visibility.py",
+  "line": 9,
+  "col": 21,
+  "end_line": 9,
+  "end_col": 68,
+  "kind": "attr:bl_description",
+  "text": "Show/hide the object on the active view layer"
+ },
+ {
+  "file": "modules/operators/open_preferences_folder.py",
+  "line": 8,
+  "col": 15,
+  "end_line": 8,
+  "end_col": 35,
+  "kind": "attr:bl_label",
+  "text": "Open Config Folder"
+ },
+ {
+  "file": "modules/operators/open_preferences_folder.py",
+  "line": 9,
+  "col": 21,
+  "end_line": 9,
+  "end_col": 85,
+  "kind": "attr:bl_description",
+  "text": "Open the folder where the modifier list preferences are stored"
+ },
+ {
+  "file": "modules/operators/preferences_active_favourite_modifier_move.py",
+  "line": 32,
+  "col": 15,
+  "end_line": 32,
+  "end_col": 50,
+  "kind": "attr:bl_label",
+  "text": "Move Active Favourite Modifier Up"
+ },
+ {
+  "file": "modules/operators/preferences_active_favourite_modifier_move.py",
+  "line": 33,
+  "col": 21,
+  "end_line": 33,
+  "end_col": 60,
+  "kind": "attr:bl_description",
+  "text": "Move the active favourite modifier up"
+ },
+ {
+  "file": "modules/operators/preferences_active_favourite_modifier_move.py",
+  "line": 46,
+  "col": 15,
+  "end_line": 46,
+  "end_col": 52,
+  "kind": "attr:bl_label",
+  "text": "Move Active Favourite Modifier Down"
+ },
+ {
+  "file": "modules/operators/preferences_active_favourite_modifier_move.py",
+  "line": 47,
+  "col": 21,
+  "end_line": 47,
+  "end_col": 62,
+  "kind": "attr:bl_description",
+  "text": "Move the active favourite modifier down"
+ },
+ {
+  "file": "modules/operators/preferences_active_favourite_modifier_remove.py",
+  "line": 9,
+  "col": 15,
+  "end_line": 9,
+  "end_col": 49,
+  "kind": "attr:bl_label",
+  "text": "Remove Active Favourite Modifier"
+ },
+ {
+  "file": "modules/operators/preferences_active_favourite_modifier_remove.py",
+  "line": 10,
+  "col": 21,
+  "end_line": 10,
+  "end_col": 58,
+  "kind": "attr:bl_description",
+  "text": "Remove the active favourite modifer"
+ },
+ {
+  "file": "modules/operators/preferences_active_favourite_modifier_slot_set.py",
+  "line": 8,
+  "col": 15,
+  "end_line": 8,
+  "end_col": 51,
+  "kind": "attr:bl_label",
+  "text": "Set Active Favourite Modifier Slot"
+ },
+ {
+  "file": "modules/operators/preferences_active_favourite_modifier_slot_set.py",
+  "line": 9,
+  "col": 21,
+  "end_line": 9,
+  "end_col": 61,
+  "kind": "attr:bl_description",
+  "text": "Set the active favourite modifier slot"
+ },
+ {
+  "file": "modules/operators/preferences_favourite_modifier_toggle.py",
+  "line": 12,
+  "col": 15,
+  "end_line": 12,
+  "end_col": 42,
+  "kind": "attr:bl_label",
+  "text": "Toggle Favourite Modifier"
+ },
+ {
+  "file": "modules/operators/preferences_favourite_modifier_toggle.py",
+  "line": 13,
+  "col": 21,
+  "end_line": 13,
+  "end_col": 50,
+  "kind": "attr:bl_description",
+  "text": "Toggle a favourite modifier"
+ },
+ {
+  "file": "modules/operators/preferences_favourite_modifiers_configuration_popup.py",
+  "line": 8,
+  "col": 15,
+  "end_line": 8,
+  "end_col": 46,
+  "kind": "attr:bl_label",
+  "text": "Configure Favourite Modifiers"
+ },
+ {
+  "file": "modules/operators/preferences_favourite_modifiers_configuration_popup.py",
+  "line": 9,
+  "col": 21,
+  "end_line": 9,
+  "end_col": 64,
+  "kind": "attr:bl_description",
+  "text": "Choose and order your favourite modifiers"
+ },
+ {
+  "file": "modules/operators/preferences_import.py",
+  "line": 13,
+  "col": 15,
+  "end_line": 13,
+  "end_col": 35,
+  "kind": "attr:bl_label",
+  "text": "Import Preferences"
+ },
+ {
+  "file": "modules/operators/preferences_import.py",
+  "line": 14,
+  "col": 21,
+  "end_line": 14,
+  "end_col": 84,
+  "kind": "attr:bl_description",
+  "text": "Import Modifier List preferences from another Blender version"
+ },
+ {
+  "file": "modules/operators/preferences_modifier_defaults_reset.py",
+  "line": 7,
+  "col": 15,
+  "end_line": 7,
+  "end_col": 40,
+  "kind": "attr:bl_label",
+  "text": "Reset Modifier Defaults"
+ },
+ {
+  "file": "modules/operators/preferences_modifier_defaults_reset.py",
+  "line": 8,
+  "col": 22,
+  "end_line": 9,
+  "end_col": 56,
+  "kind": "attr:bl_description",
+  "text": "Reset the currently shown modifier default settings to their default values"
+ },
+ {
+  "file": "modules/operators/preferences_sort_favorite_modifiers.py",
+  "line": 9,
+  "col": 15,
+  "end_line": 9,
+  "end_col": 41,
+  "kind": "attr:bl_label",
+  "text": "Sort Favourite Modifiers"
+ },
+ {
+  "file": "modules/operators/preferences_sort_favorite_modifiers.py",
+  "line": 10,
+  "col": 21,
+  "end_line": 10,
+  "end_col": 96,
+  "kind": "attr:bl_description",
+  "text": "Sort the favourite modifiers. Also removes empty slots between favourites"
+ },
+ {
+  "file": "modules/ui/attributes_ui.py",
+  "line": 58,
+  "col": 15,
+  "end_line": 58,
+  "end_col": 37,
+  "kind": "attr:bl_label",
+  "text": "Attribute Operations"
+ },
+ {
+  "file": "modules/ui/attributes_ui.py",
+  "line": 59,
+  "col": 21,
+  "end_line": 59,
+  "end_col": 43,
+  "kind": "attr:bl_description",
+  "text": "Atributte Operations"
+ },
+ {
+  "file": "modules/ui/attributes_ui.py",
+  "line": 116,
+  "col": 80,
+  "end_line": 116,
+  "end_col": 93,
+  "kind": "kwarg:name",
+  "text": "Float Value"
+ },
+ {
+  "file": "modules/ui/attributes_ui.py",
+  "line": 117,
+  "col": 117,
+  "end_line": 117,
+  "end_col": 136,
+  "kind": "kwarg:name",
+  "text": "Float Color Value"
+ },
+ {
+  "file": "modules/ui/attributes_ui.py",
+  "line": 43,
+  "col": 50,
+  "end_line": 43,
+  "end_col": 63,
+  "kind": "kwarg:text",
+  "text": "Float Value"
+ },
+ {
+  "file": "modules/ui/attributes_ui.py",
+  "line": 50,
+  "col": 47,
+  "end_line": 50,
+  "end_col": 61,
+  "kind": "kwarg:text",
+  "text": "Vertex Group"
+ },
+ {
+  "file": "modules/ui/attributes_ui.py",
+  "line": 51,
+  "col": 47,
+  "end_line": 51,
+  "end_col": 59,
+  "kind": "kwarg:text",
+  "text": "Edge Group"
+ },
+ {
+  "file": "modules/ui/attributes_ui.py",
+  "line": 52,
+  "col": 47,
+  "end_line": 52,
+  "end_col": 59,
+  "kind": "kwarg:text",
+  "text": "Face Group"
+ },
+ {
+  "file": "modules/ui/attributes_ui.py",
+  "line": 39,
+  "col": 51,
+  "end_line": 39,
+  "end_col": 59,
+  "kind": "kwarg:text",
+  "text": "Assign"
+ },
+ {
+  "file": "modules/ui/attributes_ui.py",
+  "line": 40,
+  "col": 51,
+  "end_line": 40,
+  "end_col": 59,
+  "kind": "kwarg:text",
+  "text": "Remove"
+ },
+ {
+  "file": "modules/ui/attributes_ui.py",
+  "line": 41,
+  "col": 51,
+  "end_line": 41,
+  "end_col": 59,
+  "kind": "kwarg:text",
+  "text": "Select"
+ },
+ {
+  "file": "modules/ui/attributes_ui.py",
+  "line": 45,
+  "col": 51,
+  "end_line": 45,
+  "end_col": 59,
+  "kind": "kwarg:text",
+  "text": "Assign"
+ },
+ {
+  "file": "modules/ui/attributes_ui.py",
+  "line": 46,
+  "col": 51,
+  "end_line": 46,
+  "end_col": 59,
+  "kind": "kwarg:text",
+  "text": "Remove"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 30,
+  "col": 23,
+  "end_line": 30,
+  "end_col": 40,
+  "kind": "kwarg:text",
+  "text": "Boolean Object:"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 31,
+  "col": 51,
+  "end_line": 31,
+  "end_col": 59,
+  "kind": "kwarg:text",
+  "text": "Select"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 46,
+  "col": 23,
+  "end_line": 46,
+  "end_col": 36,
+  "kind": "kwarg:text",
+  "text": "Display As:"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 52,
+  "col": 23,
+  "end_line": 52,
+  "end_col": 33,
+  "kind": "kwarg:text",
+  "text": "Shading:"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 53,
+  "col": 63,
+  "end_line": 53,
+  "end_col": 71,
+  "kind": "kwarg:text",
+  "text": "Smooth"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 57,
+  "col": 63,
+  "end_line": 57,
+  "end_col": 76,
+  "kind": "kwarg:text",
+  "text": "Auto Smooth"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 68,
+  "col": 63,
+  "end_line": 68,
+  "end_col": 69,
+  "kind": "kwarg:text",
+  "text": "Flat"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 162,
+  "col": 45,
+  "end_line": 162,
+  "end_col": 59,
+  "kind": "kwarg:text",
+  "text": "Outside Only"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 74,
+  "col": 26,
+  "end_line": 74,
+  "end_col": 47,
+  "kind": "kwarg:text",
+  "text": "Boolean Collection:"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 89,
+  "col": 60,
+  "end_line": 89,
+  "end_col": 66,
+  "kind": "kwarg:text",
+  "text": "Hide"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 93,
+  "col": 26,
+  "end_line": 93,
+  "end_col": 54,
+  "kind": "kwarg:text",
+  "text": "Set Objects To Display As:"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 97,
+  "col": 70,
+  "end_line": 97,
+  "end_col": 80,
+  "kind": "kwarg:text",
+  "text": "Textured"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 101,
+  "col": 70,
+  "end_line": 101,
+  "end_col": 77,
+  "kind": "kwarg:text",
+  "text": "Solid"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 105,
+  "col": 70,
+  "end_line": 105,
+  "end_col": 76,
+  "kind": "kwarg:text",
+  "text": "Wire"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 109,
+  "col": 70,
+  "end_line": 109,
+  "end_col": 78,
+  "kind": "kwarg:text",
+  "text": "Bounds"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 116,
+  "col": 34,
+  "end_line": 116,
+  "end_col": 56,
+  "kind": "kwarg:text",
+  "text": "Shade Objects Smooth"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 120,
+  "col": 78,
+  "end_line": 120,
+  "end_col": 98,
+  "kind": "kwarg:text",
+  "text": "Shade Objects Flat"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 126,
+  "col": 66,
+  "end_line": 126,
+  "end_col": 82,
+  "kind": "kwarg:text",
+  "text": "Select Objects"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 141,
+  "col": 76,
+  "end_line": 141,
+  "end_col": 90,
+  "kind": "kwarg:text",
+  "text": "Edit Lattice"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 144,
+  "col": 64,
+  "end_line": 144,
+  "end_col": 78,
+  "kind": "kwarg:text",
+  "text": "Edit Lattice"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 64,
+  "col": 31,
+  "end_line": 64,
+  "end_col": 49,
+  "kind": "kwarg:text",
+  "text": "Smooth by Angle:"
+ },
+ {
+  "file": "modules/ui/ml_modifier_layouts.py",
+  "line": 65,
+  "col": 50,
+  "end_line": 65,
+  "end_col": 57,
+  "kind": "kwarg:text",
+  "text": "Angle"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 689,
+  "col": 15,
+  "end_line": 689,
+  "end_col": 29,
+  "kind": "attr:bl_label",
+  "text": "Add Modifier"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 690,
+  "col": 21,
+  "end_line": 690,
+  "end_col": 77,
+  "kind": "attr:bl_description",
+  "text": "Add a procedural operation/effect to the active object"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 958,
+  "col": 15,
+  "end_line": 958,
+  "end_col": 32,
+  "kind": "attr:bl_label",
+  "text": "Show Node Group"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 970,
+  "col": 15,
+  "end_line": 970,
+  "end_col": 32,
+  "kind": "attr:bl_label",
+  "text": "Modifier Extras"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 1076,
+  "col": 15,
+  "end_line": 1076,
+  "end_col": 31,
+  "kind": "attr:bl_label",
+  "text": "Gizmo Settings"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 464,
+  "col": 67,
+  "end_line": 464,
+  "end_col": 84,
+  "kind": "kwarg:text",
+  "text": "Reset Transform"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 466,
+  "col": 22,
+  "end_line": 466,
+  "end_col": 33,
+  "kind": "kwarg:text",
+  "text": "Location:"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 470,
+  "col": 22,
+  "end_line": 470,
+  "end_col": 33,
+  "kind": "kwarg:text",
+  "text": "Rotation:"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 474,
+  "col": 22,
+  "end_line": 474,
+  "end_col": 30,
+  "kind": "kwarg:text",
+  "text": "Parent"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 499,
+  "col": 50,
+  "end_line": 499,
+  "end_col": 64,
+  "kind": "kwarg:text",
+  "text": "Select Gizmo"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 558,
+  "col": 19,
+  "end_line": 558,
+  "end_col": 25,
+  "kind": "kwarg:text",
+  "text": "Edit"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 564,
+  "col": 19,
+  "end_line": 564,
+  "end_col": 29,
+  "kind": "kwarg:text",
+  "text": "Generate"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 572,
+  "col": 19,
+  "end_line": 572,
+  "end_col": 27,
+  "kind": "kwarg:text",
+  "text": "Deform"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 578,
+  "col": 19,
+  "end_line": 578,
+  "end_col": 28,
+  "kind": "kwarg:text",
+  "text": "Physics"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 586,
+  "col": 19,
+  "end_line": 586,
+  "end_col": 25,
+  "kind": "kwarg:text",
+  "text": "Edit"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 592,
+  "col": 19,
+  "end_line": 592,
+  "end_col": 29,
+  "kind": "kwarg:text",
+  "text": "Generate"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 600,
+  "col": 19,
+  "end_line": 600,
+  "end_col": 27,
+  "kind": "kwarg:text",
+  "text": "Deform"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 606,
+  "col": 19,
+  "end_line": 606,
+  "end_col": 28,
+  "kind": "kwarg:text",
+  "text": "Physics"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 614,
+  "col": 19,
+  "end_line": 614,
+  "end_col": 29,
+  "kind": "kwarg:text",
+  "text": "Generate"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 622,
+  "col": 19,
+  "end_line": 622,
+  "end_col": 25,
+  "kind": "kwarg:text",
+  "text": "Edit"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 628,
+  "col": 19,
+  "end_line": 628,
+  "end_col": 29,
+  "kind": "kwarg:text",
+  "text": "Generate"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 634,
+  "col": 19,
+  "end_line": 634,
+  "end_col": 27,
+  "kind": "kwarg:text",
+  "text": "Deform"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 640,
+  "col": 19,
+  "end_line": 640,
+  "end_col": 28,
+  "kind": "kwarg:text",
+  "text": "Physics"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 648,
+  "col": 19,
+  "end_line": 648,
+  "end_col": 25,
+  "kind": "kwarg:text",
+  "text": "Edit"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 654,
+  "col": 19,
+  "end_line": 654,
+  "end_col": 27,
+  "kind": "kwarg:text",
+  "text": "Deform"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 660,
+  "col": 19,
+  "end_line": 660,
+  "end_col": 28,
+  "kind": "kwarg:text",
+  "text": "Physics"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 668,
+  "col": 19,
+  "end_line": 668,
+  "end_col": 29,
+  "kind": "kwarg:text",
+  "text": "Generate"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 676,
+  "col": 19,
+  "end_line": 676,
+  "end_col": 29,
+  "kind": "kwarg:text",
+  "text": "Generate"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 682,
+  "col": 19,
+  "end_line": 682,
+  "end_col": 27,
+  "kind": "kwarg:text",
+  "text": "Deform"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 1337,
+  "col": 12,
+  "end_line": 1337,
+  "end_col": 21,
+  "kind": "enum",
+  "text": "LATTICE"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 453,
+  "col": 26,
+  "end_line": 453,
+  "end_col": 36,
+  "kind": "kwarg:text",
+  "text": "No gizmo"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 460,
+  "col": 57,
+  "end_line": 460,
+  "end_col": 71,
+  "kind": "kwarg:text",
+  "text": "Display Size"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 486,
+  "col": 59,
+  "end_line": 486,
+  "end_col": 83,
+  "kind": "kwarg:text",
+  "text": "Gizmo To Active Object"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 494,
+  "col": 58,
+  "end_line": 494,
+  "end_col": 82,
+  "kind": "kwarg:text",
+  "text": "Active Object To Gizmo"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 725,
+  "col": 57,
+  "end_line": 725,
+  "end_col": 71,
+  "kind": "kwarg:text",
+  "text": "Show Timings"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 726,
+  "col": 59,
+  "end_line": 726,
+  "end_col": 71,
+  "kind": "kwarg:text",
+  "text": "In Seconds"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 728,
+  "col": 55,
+  "end_line": 728,
+  "end_col": 72,
+  "kind": "kwarg:text",
+  "text": "Show Total Time"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 1047,
+  "col": 26,
+  "end_line": 1047,
+  "end_col": 67,
+  "kind": "kwarg:text",
+  "text": "Syncronize Modifiers Between Instances:"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 1049,
+  "col": 78,
+  "end_line": 1049,
+  "end_col": 91,
+  "kind": "kwarg:text",
+  "text": "Active Only"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 1050,
+  "col": 76,
+  "end_line": 1050,
+  "end_col": 81,
+  "kind": "kwarg:text",
+  "text": "All"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 80,
+  "col": 42,
+  "end_line": 80,
+  "end_col": 56,
+  "kind": "kwarg:text",
+  "text": "Add Modifier"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 1152,
+  "col": 27,
+  "end_line": 1152,
+  "end_col": 55,
+  "kind": "kwarg:text",
+  "text": "Add New Modifier Shift + A"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 1382,
+  "col": 45,
+  "end_line": 1382,
+  "end_col": 59,
+  "kind": "kwarg:text",
+  "text": "Add Modifier"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 1186,
+  "col": 62,
+  "end_line": 1186,
+  "end_col": 70,
+  "kind": "kwarg:text",
+  "text": "Select"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 1278,
+  "col": 65,
+  "end_line": 1278,
+  "end_col": 74,
+  "kind": "kwarg:text",
+  "text": "Convert"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 1380,
+  "col": 34,
+  "end_line": 1380,
+  "end_col": 62,
+  "kind": "kwarg:text",
+  "text": "Add New Modifier Shift + A"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 1230,
+  "col": 35,
+  "end_line": 1230,
+  "end_col": 100,
+  "kind": "kwarg:text",
+  "text": "Unsuported Constraint on Object! Switch to Stack to avoid bugs!"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 1263,
+  "col": 31,
+  "end_line": 1263,
+  "end_col": 48,
+  "kind": "kwarg:text",
+  "text": "Frozen Modifier"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 1265,
+  "col": 31,
+  "end_line": 1265,
+  "end_col": 51,
+  "kind": "kwarg:text",
+  "text": "Edit Mesh Modifier"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 1266,
+  "col": 31,
+  "end_line": 1266,
+  "end_col": 48,
+  "kind": "kwarg:text",
+  "text": "Frozen Modifier"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 1268,
+  "col": 31,
+  "end_line": 1268,
+  "end_col": 51,
+  "kind": "kwarg:text",
+  "text": "Edit Mesh Modifier"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 1280,
+  "col": 61,
+  "end_line": 1280,
+  "end_col": 70,
+  "kind": "kwarg:text",
+  "text": "Convert"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 1224,
+  "col": 51,
+  "end_line": 1224,
+  "end_col": 86,
+  "kind": "kwarg:text",
+  "text": "Instanced, Modifiers may not work"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 1225,
+  "col": 76,
+  "end_line": 1225,
+  "end_col": 89,
+  "kind": "kwarg:text",
+  "text": "As Instance"
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 1204,
+  "col": 51,
+  "end_line": 1204,
+  "end_col": 82,
+  "kind": "kwarg:text",
+  "text": "Linked Modifier Instance of: "
+ },
+ {
+  "file": "modules/ui/modifiers_ui.py",
+  "line": 1217,
+  "col": 51,
+  "end_line": 1217,
+  "end_col": 86,
+  "kind": "kwarg:text",
+  "text": "Overridden Modifier Instance of: "
+ },
+ {
+  "file": "modules/ui/popup.py",
+  "line": 15,
+  "col": 15,
+  "end_line": 15,
+  "end_col": 31,
+  "kind": "attr:bl_label",
+  "text": "Modifier Popup"
+ },
+ {
+  "file": "modules/ui/popup.py",
+  "line": 42,
+  "col": 30,
+  "end_line": 42,
+  "end_col": 48,
+  "kind": "kwarg:text",
+  "text": "No active object"
+ },
+ {
+  "file": "modules/ui/popup.py",
+  "line": 58,
+  "col": 27,
+  "end_line": 58,
+  "end_col": 43,
+  "kind": "kwarg:text",
+  "text": "Modifier Popup"
+ },
+ {
+  "file": "modules/ui/popup.py",
+  "line": 45,
+  "col": 30,
+  "end_line": 45,
+  "end_col": 49,
+  "kind": "kwarg:text",
+  "text": "Wrong object type"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 53,
+  "col": 23,
+  "end_line": 53,
+  "end_col": 32,
+  "kind": "kwarg:text",
+  "text": "Object:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 58,
+  "col": 23,
+  "end_line": 58,
+  "end_col": 33,
+  "kind": "kwarg:text",
+  "text": "Bind To:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 59,
+  "col": 47,
+  "end_line": 59,
+  "end_col": 62,
+  "kind": "kwarg:text",
+  "text": "Vertex Groups"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 60,
+  "col": 48,
+  "end_line": 60,
+  "end_col": 64,
+  "kind": "kwarg:text",
+  "text": "Bone Envelopes"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 96,
+  "col": 48,
+  "end_line": 96,
+  "end_col": 55,
+  "kind": "kwarg:text",
+  "text": "Merge"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 99,
+  "col": 52,
+  "end_line": 99,
+  "end_col": 64,
+  "kind": "kwarg:text",
+  "text": "First Last"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 100,
+  "col": 45,
+  "end_line": 100,
+  "end_col": 55,
+  "kind": "kwarg:text",
+  "text": "Distance"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 118,
+  "col": 23,
+  "end_line": 118,
+  "end_col": 29,
+  "kind": "kwarg:text",
+  "text": "UVs:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 145,
+  "col": 26,
+  "end_line": 145,
+  "end_col": 41,
+  "kind": "kwarg:text",
+  "text": "Limit Method:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 173,
+  "col": 26,
+  "end_line": 173,
+  "end_col": 40,
+  "kind": "kwarg:text",
+  "text": "Offset Type:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 176,
+  "col": 26,
+  "end_line": 176,
+  "end_col": 39,
+  "kind": "kwarg:text",
+  "text": "Miter Type:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 177,
+  "col": 50,
+  "end_line": 177,
+  "end_col": 57,
+  "kind": "kwarg:text",
+  "text": "Outer"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 178,
+  "col": 50,
+  "end_line": 178,
+  "end_col": 57,
+  "kind": "kwarg:text",
+  "text": "Inner"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 182,
+  "col": 26,
+  "end_line": 182,
+  "end_col": 47,
+  "kind": "kwarg:text",
+  "text": "Face Strength Mode:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 185,
+  "col": 26,
+  "end_line": 185,
+  "end_col": 46,
+  "kind": "kwarg:text",
+  "text": "Intersection Type:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 188,
+  "col": 26,
+  "end_line": 188,
+  "end_col": 41,
+  "kind": "kwarg:text",
+  "text": "Profile Type:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 201,
+  "col": 23,
+  "end_line": 201,
+  "end_col": 38,
+  "kind": "kwarg:text",
+  "text": "Operand Type:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 215,
+  "col": 23,
+  "end_line": 215,
+  "end_col": 32,
+  "kind": "kwarg:text",
+  "text": "Solver:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 253,
+  "col": 26,
+  "end_line": 253,
+  "end_col": 39,
+  "kind": "kwarg:text",
+  "text": "Evaluation:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 264,
+  "col": 26,
+  "end_line": 264,
+  "end_col": 41,
+  "kind": "kwarg:text",
+  "text": "Time Mapping:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 282,
+  "col": 26,
+  "end_line": 282,
+  "end_col": 41,
+  "kind": "kwarg:text",
+  "text": "Axis Mapping:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 285,
+  "col": 25,
+  "end_line": 285,
+  "end_col": 43,
+  "kind": "kwarg:text",
+  "text": "Forward/Up Axis:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 289,
+  "col": 25,
+  "end_line": 289,
+  "end_col": 37,
+  "kind": "kwarg:text",
+  "text": "Flip Axis:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 294,
+  "col": 26,
+  "end_line": 294,
+  "end_col": 50,
+  "kind": "kwarg:text",
+  "text": "Cache File Properties:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 300,
+  "col": 26,
+  "end_line": 300,
+  "end_col": 48,
+  "kind": "kwarg:text",
+  "text": "Modifier Properties:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 328,
+  "col": 23,
+  "end_line": 328,
+  "end_col": 30,
+  "kind": "kwarg:text",
+  "text": "Time:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 332,
+  "col": 23,
+  "end_line": 332,
+  "end_col": 43,
+  "kind": "kwarg:text",
+  "text": "Render Procedural:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 336,
+  "col": 23,
+  "end_line": 336,
+  "end_col": 34,
+  "kind": "kwarg:text",
+  "text": "Velocity:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 340,
+  "col": 23,
+  "end_line": 340,
+  "end_col": 34,
+  "kind": "kwarg:text",
+  "text": "Override:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 368,
+  "col": 23,
+  "end_line": 368,
+  "end_col": 38,
+  "kind": "kwarg:text",
+  "text": "Vertex Group:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 373,
+  "col": 23,
+  "end_line": 373,
+  "end_col": 40,
+  "kind": "kwarg:text",
+  "text": "Control Object:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 379,
+  "col": 26,
+  "end_line": 379,
+  "end_col": 63,
+  "kind": "kwarg:text",
+  "text": "Settings are inside the Physics tab"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 382,
+  "col": 26,
+  "end_line": 382,
+  "end_col": 63,
+  "kind": "kwarg:text",
+  "text": "Settings are inside the Physics tab"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 388,
+  "col": 23,
+  "end_line": 388,
+  "end_col": 32,
+  "kind": "kwarg:text",
+  "text": "Object:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 391,
+  "col": 23,
+  "end_line": 391,
+  "end_col": 38,
+  "kind": "kwarg:text",
+  "text": "Vertex Group:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 395,
+  "col": 26,
+  "end_line": 395,
+  "end_col": 45,
+  "kind": "kwarg:text",
+  "text": "Deformation Axis:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 447,
+  "col": 23,
+  "end_line": 447,
+  "end_col": 33,
+  "kind": "kwarg:text",
+  "text": "Texture:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 453,
+  "col": 23,
+  "end_line": 453,
+  "end_col": 35,
+  "kind": "kwarg:text",
+  "text": "Direction:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 458,
+  "col": 23,
+  "end_line": 458,
+  "end_col": 38,
+  "kind": "kwarg:text",
+  "text": "Vertex Group:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 465,
+  "col": 23,
+  "end_line": 465,
+  "end_col": 45,
+  "kind": "kwarg:text",
+  "text": "Texture Coordinates:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 485,
+  "col": 26,
+  "end_line": 485,
+  "end_col": 63,
+  "kind": "kwarg:text",
+  "text": "Settings are inside the Physics tab"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 491,
+  "col": 44,
+  "end_line": 491,
+  "end_col": 56,
+  "kind": "kwarg:text",
+  "text": "Edge Angle"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 496,
+  "col": 46,
+  "end_line": 496,
+  "end_col": 59,
+  "kind": "kwarg:text",
+  "text": "Sharp Edges"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 502,
+  "col": 23,
+  "end_line": 502,
+  "end_col": 38,
+  "kind": "kwarg:text",
+  "text": "Vertex Group:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 509,
+  "col": 23,
+  "end_line": 509,
+  "end_col": 36,
+  "kind": "kwarg:text",
+  "text": "Particle UV"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 519,
+  "col": 55,
+  "end_line": 519,
+  "end_col": 64,
+  "kind": "kwarg:text",
+  "text": "Refresh"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 522,
+  "col": 26,
+  "end_line": 522,
+  "end_col": 63,
+  "kind": "kwarg:text",
+  "text": "Settings are inside the Physics tab"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 529,
+  "col": 23,
+  "end_line": 529,
+  "end_col": 32,
+  "kind": "kwarg:text",
+  "text": "Object:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 535,
+  "col": 23,
+  "end_line": 535,
+  "end_col": 38,
+  "kind": "kwarg:text",
+  "text": "Vertex Group:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 589,
+  "col": 23,
+  "end_line": 589,
+  "end_col": 30,
+  "kind": "kwarg:text",
+  "text": "Axis:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 595,
+  "col": 23,
+  "end_line": 595,
+  "end_col": 32,
+  "kind": "kwarg:text",
+  "text": "Lambda:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 596,
+  "col": 43,
+  "end_line": 596,
+  "end_col": 51,
+  "kind": "kwarg:text",
+  "text": "Factor"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 597,
+  "col": 43,
+  "end_line": 597,
+  "end_col": 51,
+  "kind": "kwarg:text",
+  "text": "Border"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 603,
+  "col": 26,
+  "end_line": 603,
+  "end_col": 41,
+  "kind": "kwarg:text",
+  "text": "Vertex Group:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 612,
+  "col": 23,
+  "end_line": 612,
+  "end_col": 32,
+  "kind": "kwarg:text",
+  "text": "Object:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 616,
+  "col": 23,
+  "end_line": 616,
+  "end_col": 38,
+  "kind": "kwarg:text",
+  "text": "Vertex Group:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 652,
+  "col": 23,
+  "end_line": 652,
+  "end_col": 32,
+  "kind": "kwarg:text",
+  "text": "Object:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 656,
+  "col": 23,
+  "end_line": 656,
+  "end_col": 38,
+  "kind": "kwarg:text",
+  "text": "Vertex Group:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 680,
+  "col": 23,
+  "end_line": 680,
+  "end_col": 30,
+  "kind": "kwarg:text",
+  "text": "Axis:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 685,
+  "col": 23,
+  "end_line": 685,
+  "end_col": 32,
+  "kind": "kwarg:text",
+  "text": "Bisect:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 692,
+  "col": 23,
+  "end_line": 692,
+  "end_col": 30,
+  "kind": "kwarg:text",
+  "text": "Flip:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 701,
+  "col": 23,
+  "end_line": 701,
+  "end_col": 39,
+  "kind": "kwarg:text",
+  "text": "Mirror Object:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 707,
+  "col": 23,
+  "end_line": 707,
+  "end_col": 33,
+  "kind": "kwarg:text",
+  "text": "Options:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 710,
+  "col": 54,
+  "end_line": 710,
+  "end_col": 69,
+  "kind": "kwarg:text",
+  "text": "Vertex Groups"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 711,
+  "col": 38,
+  "end_line": 711,
+  "end_col": 48,
+  "kind": "kwarg:text",
+  "text": "Clipping"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 713,
+  "col": 46,
+  "end_line": 713,
+  "end_col": 53,
+  "kind": "kwarg:text",
+  "text": "Merge"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 727,
+  "col": 23,
+  "end_line": 727,
+  "end_col": 34,
+  "kind": "kwarg:text",
+  "text": "Textures:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 729,
+  "col": 42,
+  "end_line": 729,
+  "end_col": 50,
+  "kind": "kwarg:text",
+  "text": "Flip U"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 730,
+  "col": 42,
+  "end_line": 730,
+  "end_col": 50,
+  "kind": "kwarg:text",
+  "text": "Flip V"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 732,
+  "col": 45,
+  "end_line": 732,
+  "end_col": 56,
+  "kind": "kwarg:text",
+  "text": "Flip UDIM"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 759,
+  "col": 36,
+  "end_line": 759,
+  "end_col": 45,
+  "kind": "kwarg:text",
+  "text": "Preview"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 760,
+  "col": 43,
+  "end_line": 760,
+  "end_col": 51,
+  "kind": "kwarg:text",
+  "text": "Sculpt"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 761,
+  "col": 43,
+  "end_line": 761,
+  "end_col": 51,
+  "kind": "kwarg:text",
+  "text": "Render"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 776,
+  "col": 23,
+  "end_line": 776,
+  "end_col": 35,
+  "kind": "kwarg:text",
+  "text": "UV Smooth:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 779,
+  "col": 23,
+  "end_line": 779,
+  "end_col": 41,
+  "kind": "kwarg:text",
+  "text": "Boundary Smooth:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 790,
+  "col": 60,
+  "end_line": 790,
+  "end_col": 71,
+  "kind": "kwarg:text",
+  "text": "Subdivide"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 793,
+  "col": 60,
+  "end_line": 793,
+  "end_col": 78,
+  "kind": "kwarg:text",
+  "text": "Subdivide Simple"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 796,
+  "col": 60,
+  "end_line": 796,
+  "end_col": 78,
+  "kind": "kwarg:text",
+  "text": "Subdivide Linear"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 799,
+  "col": 66,
+  "end_line": 799,
+  "end_col": 81,
+  "kind": "kwarg:text",
+  "text": "Delete Higher"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 800,
+  "col": 57,
+  "end_line": 800,
+  "end_col": 70,
+  "kind": "kwarg:text",
+  "text": "Unsubdivide"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 801,
+  "col": 53,
+  "end_line": 801,
+  "end_col": 62,
+  "kind": "kwarg:text",
+  "text": "Reshape"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 802,
+  "col": 56,
+  "end_line": 802,
+  "end_col": 68,
+  "kind": "kwarg:text",
+  "text": "Apply Base"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 859,
+  "col": 26,
+  "end_line": 859,
+  "end_col": 34,
+  "kind": "kwarg:text",
+  "text": "Waves:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 865,
+  "col": 40,
+  "end_line": 865,
+  "end_col": 47,
+  "kind": "kwarg:text",
+  "text": "Scale"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 870,
+  "col": 44,
+  "end_line": 870,
+  "end_col": 55,
+  "kind": "kwarg:text",
+  "text": "Alignment"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 873,
+  "col": 44,
+  "end_line": 873,
+  "end_col": 55,
+  "kind": "kwarg:text",
+  "text": "Direction"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 886,
+  "col": 43,
+  "end_line": 886,
+  "end_col": 53,
+  "kind": "kwarg:text",
+  "text": "Coverage"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 890,
+  "col": 23,
+  "end_line": 890,
+  "end_col": 46,
+  "kind": "kwarg:text",
+  "text": "Foam Data Layer Name:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 897,
+  "col": 39,
+  "end_line": 897,
+  "end_col": 55,
+  "kind": "kwarg:text",
+  "text": "Generate Spray"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 900,
+  "col": 42,
+  "end_line": 900,
+  "end_col": 56,
+  "kind": "kwarg:text",
+  "text": "Invert Spray"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 904,
+  "col": 23,
+  "end_line": 904,
+  "end_col": 47,
+  "kind": "kwarg:text",
+  "text": "Spray Data Layer Name:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 918,
+  "col": 41,
+  "end_line": 918,
+  "end_col": 48,
+  "kind": "kwarg:text",
+  "text": "Start"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 919,
+  "col": 39,
+  "end_line": 919,
+  "end_col": 44,
+  "kind": "kwarg:text",
+  "text": "End"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 922,
+  "col": 23,
+  "end_line": 922,
+  "end_col": 36,
+  "kind": "kwarg:text",
+  "text": "Cache path:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 943,
+  "col": 23,
+  "end_line": 943,
+  "end_col": 37,
+  "kind": "kwarg:text",
+  "text": "Create From:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 950,
+  "col": 23,
+  "end_line": 950,
+  "end_col": 45,
+  "kind": "kwarg:text",
+  "text": "Show Particles When:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 956,
+  "col": 45,
+  "end_line": 956,
+  "end_col": 53,
+  "kind": "kwarg:text",
+  "text": "Amount"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 957,
+  "col": 45,
+  "end_line": 957,
+  "end_col": 53,
+  "kind": "kwarg:text",
+  "text": "Offset"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 964,
+  "col": 41,
+  "end_line": 964,
+  "end_col": 61,
+  "kind": "kwarg:text",
+  "text": "Create Along Paths"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 972,
+  "col": 45,
+  "end_line": 972,
+  "end_col": 53,
+  "kind": "kwarg:text",
+  "text": "Random"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 975,
+  "col": 45,
+  "end_line": 975,
+  "end_col": 53,
+  "kind": "kwarg:text",
+  "text": "Random"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 980,
+  "col": 79,
+  "end_line": 980,
+  "end_col": 92,
+  "kind": "kwarg:text",
+  "text": "Index Layer"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 981,
+  "col": 79,
+  "end_line": 981,
+  "end_col": 92,
+  "kind": "kwarg:text",
+  "text": "Value Layer"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 984,
+  "col": 26,
+  "end_line": 984,
+  "end_col": 77,
+  "kind": "kwarg:text",
+  "text": "Settings can be found inside the Particle context"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 991,
+  "col": 36,
+  "end_line": 991,
+  "end_col": 44,
+  "kind": "kwarg:text",
+  "text": "AxisOb"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1017,
+  "col": 23,
+  "end_line": 1017,
+  "end_col": 32,
+  "kind": "kwarg:text",
+  "text": "Target:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1020,
+  "col": 23,
+  "end_line": 1020,
+  "end_col": 38,
+  "kind": "kwarg:text",
+  "text": "Vertex Group:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1031,
+  "col": 23,
+  "end_line": 1031,
+  "end_col": 30,
+  "kind": "kwarg:text",
+  "text": "Mode:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1074,
+  "col": 23,
+  "end_line": 1074,
+  "end_col": 38,
+  "kind": "kwarg:text",
+  "text": "Vertex Group:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1082,
+  "col": 23,
+  "end_line": 1082,
+  "end_col": 38,
+  "kind": "kwarg:text",
+  "text": "Axis, Origin:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1099,
+  "col": 23,
+  "end_line": 1099,
+  "end_col": 32,
+  "kind": "kwarg:text",
+  "text": "Deform:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1107,
+  "col": 26,
+  "end_line": 1107,
+  "end_col": 63,
+  "kind": "kwarg:text",
+  "text": "Settings are inside the Physics tab"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1113,
+  "col": 23,
+  "end_line": 1113,
+  "end_col": 30,
+  "kind": "kwarg:text",
+  "text": "Axis:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1121,
+  "col": 23,
+  "end_line": 1121,
+  "end_col": 38,
+  "kind": "kwarg:text",
+  "text": "Vertex Group:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1127,
+  "col": 26,
+  "end_line": 1127,
+  "end_col": 63,
+  "kind": "kwarg:text",
+  "text": "Settings are inside the Physics tab"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1158,
+  "col": 52,
+  "end_line": 1158,
+  "end_col": 60,
+  "kind": "kwarg:text",
+  "text": "Factor"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1194,
+  "col": 23,
+  "end_line": 1194,
+  "end_col": 47,
+  "kind": "kwarg:text",
+  "text": "Material Index Offset:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1201,
+  "col": 49,
+  "end_line": 1201,
+  "end_col": 54,
+  "kind": "kwarg:text",
+  "text": "Rim"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1206,
+  "col": 23,
+  "end_line": 1206,
+  "end_col": 44,
+  "kind": "kwarg:text",
+  "text": "Shell Vertex Group:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1210,
+  "col": 23,
+  "end_line": 1210,
+  "end_col": 42,
+  "kind": "kwarg:text",
+  "text": "Rim Vertex Group:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1233,
+  "col": 23,
+  "end_line": 1233,
+  "end_col": 38,
+  "kind": "kwarg:text",
+  "text": "Subdivisions:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1235,
+  "col": 36,
+  "end_line": 1235,
+  "end_col": 46,
+  "kind": "kwarg:text",
+  "text": "Viewport"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1238,
+  "col": 43,
+  "end_line": 1238,
+  "end_col": 51,
+  "kind": "kwarg:text",
+  "text": "Render"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1276,
+  "col": 23,
+  "end_line": 1276,
+  "end_col": 35,
+  "kind": "kwarg:text",
+  "text": "UV Smooth:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1278,
+  "col": 23,
+  "end_line": 1278,
+  "end_col": 41,
+  "kind": "kwarg:text",
+  "text": "Boundary Smooth:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1288,
+  "col": 26,
+  "end_line": 1288,
+  "end_col": 63,
+  "kind": "kwarg:text",
+  "text": "Settings are inside the Physics tab"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1294,
+  "col": 23,
+  "end_line": 1294,
+  "end_col": 32,
+  "kind": "kwarg:text",
+  "text": "Target:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1298,
+  "col": 23,
+  "end_line": 1298,
+  "end_col": 38,
+  "kind": "kwarg:text",
+  "text": "Vertex Group:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1331,
+  "col": 45,
+  "end_line": 1331,
+  "end_col": 57,
+  "kind": "kwarg:text",
+  "text": "Projectors"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1339,
+  "col": 38,
+  "end_line": 1339,
+  "end_col": 48,
+  "kind": "kwarg:text",
+  "text": "Aspect X"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1340,
+  "col": 38,
+  "end_line": 1340,
+  "end_col": 48,
+  "kind": "kwarg:text",
+  "text": "Aspect Y"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1343,
+  "col": 37,
+  "end_line": 1343,
+  "end_col": 46,
+  "kind": "kwarg:text",
+  "text": "Scale X"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1344,
+  "col": 37,
+  "end_line": 1344,
+  "end_col": 46,
+  "kind": "kwarg:text",
+  "text": "Scale Y"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1351,
+  "col": 23,
+  "end_line": 1351,
+  "end_col": 30,
+  "kind": "kwarg:text",
+  "text": "From:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1355,
+  "col": 23,
+  "end_line": 1355,
+  "end_col": 28,
+  "kind": "kwarg:text",
+  "text": "To:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1394,
+  "col": 23,
+  "end_line": 1394,
+  "end_col": 33,
+  "kind": "kwarg:text",
+  "text": "Texture:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1398,
+  "col": 23,
+  "end_line": 1398,
+  "end_col": 45,
+  "kind": "kwarg:text",
+  "text": "Texture Coordinates:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1413,
+  "col": 23,
+  "end_line": 1413,
+  "end_col": 32,
+  "kind": "kwarg:text",
+  "text": "Motion:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1422,
+  "col": 42,
+  "end_line": 1422,
+  "end_col": 45,
+  "kind": "kwarg:text",
+  "text": "X"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1423,
+  "col": 42,
+  "end_line": 1423,
+  "end_col": 45,
+  "kind": "kwarg:text",
+  "text": "Y"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1424,
+  "col": 42,
+  "end_line": 1424,
+  "end_col": 45,
+  "kind": "kwarg:text",
+  "text": "Z"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1429,
+  "col": 23,
+  "end_line": 1429,
+  "end_col": 30,
+  "kind": "kwarg:text",
+  "text": "Time:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1431,
+  "col": 41,
+  "end_line": 1431,
+  "end_col": 49,
+  "kind": "kwarg:text",
+  "text": "Offset"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1432,
+  "col": 38,
+  "end_line": 1432,
+  "end_col": 44,
+  "kind": "kwarg:text",
+  "text": "Life"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1433,
+  "col": 42,
+  "end_line": 1433,
+  "end_col": 51,
+  "kind": "kwarg:text",
+  "text": "Damping"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1436,
+  "col": 23,
+  "end_line": 1436,
+  "end_col": 34,
+  "kind": "kwarg:text",
+  "text": "Position:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1438,
+  "col": 46,
+  "end_line": 1438,
+  "end_col": 49,
+  "kind": "kwarg:text",
+  "text": "X"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1439,
+  "col": 46,
+  "end_line": 1439,
+  "end_col": 49,
+  "kind": "kwarg:text",
+  "text": "Y"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1440,
+  "col": 44,
+  "end_line": 1440,
+  "end_col": 53,
+  "kind": "kwarg:text",
+  "text": "Falloff"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1450,
+  "col": 23,
+  "end_line": 1450,
+  "end_col": 32,
+  "kind": "kwarg:text",
+  "text": "Texture"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1501,
+  "col": 26,
+  "end_line": 1501,
+  "end_col": 51,
+  "kind": "kwarg:text",
+  "text": "Influence/Mask Options:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1504,
+  "col": 25,
+  "end_line": 1504,
+  "end_col": 44,
+  "kind": "kwarg:text",
+  "text": "Global Influence:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1541,
+  "col": 23,
+  "end_line": 1541,
+  "end_col": 38,
+  "kind": "kwarg:text",
+  "text": "Vertex Group:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1544,
+  "col": 23,
+  "end_line": 1544,
+  "end_col": 40,
+  "kind": "kwarg:text",
+  "text": "Default Weight:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1578,
+  "col": 23,
+  "end_line": 1578,
+  "end_col": 40,
+  "kind": "kwarg:text",
+  "text": "Vertex Group A:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1582,
+  "col": 23,
+  "end_line": 1582,
+  "end_col": 42,
+  "kind": "kwarg:text",
+  "text": "Default Weight A:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1585,
+  "col": 23,
+  "end_line": 1585,
+  "end_col": 34,
+  "kind": "kwarg:text",
+  "text": "Mix Mode:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1589,
+  "col": 23,
+  "end_line": 1589,
+  "end_col": 40,
+  "kind": "kwarg:text",
+  "text": "Vertex Group B:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1593,
+  "col": 23,
+  "end_line": 1593,
+  "end_col": 42,
+  "kind": "kwarg:text",
+  "text": "Default Weight B:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1596,
+  "col": 23,
+  "end_line": 1596,
+  "end_col": 33,
+  "kind": "kwarg:text",
+  "text": "Mix Set:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1610,
+  "col": 23,
+  "end_line": 1610,
+  "end_col": 38,
+  "kind": "kwarg:text",
+  "text": "Vertex Group:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1614,
+  "col": 23,
+  "end_line": 1614,
+  "end_col": 39,
+  "kind": "kwarg:text",
+  "text": "Target Object:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1620,
+  "col": 23,
+  "end_line": 1620,
+  "end_col": 34,
+  "kind": "kwarg:text",
+  "text": "Distance:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1648,
+  "col": 57,
+  "end_line": 1648,
+  "end_col": 74,
+  "kind": "kwarg:text",
+  "text": "Create Armature"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1660,
+  "col": 23,
+  "end_line": 1660,
+  "end_col": 43,
+  "kind": "kwarg:text",
+  "text": "Selected Vertices:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1666,
+  "col": 51,
+  "end_line": 1666,
+  "end_col": 62,
+  "kind": "kwarg:text",
+  "text": "Mark Root"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1667,
+  "col": 56,
+  "end_line": 1667,
+  "end_col": 72,
+  "kind": "kwarg:text",
+  "text": "Equalize Radii"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1670,
+  "col": 23,
+  "end_line": 1670,
+  "end_col": 39,
+  "kind": "kwarg:text",
+  "text": "Symmetry Axes:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1679,
+  "col": 23,
+  "end_line": 1679,
+  "end_col": 37,
+  "kind": "kwarg:text",
+  "text": "Quad Method:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1685,
+  "col": 23,
+  "end_line": 1685,
+  "end_col": 37,
+  "kind": "kwarg:text",
+  "text": "Ngon Method:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1687,
+  "col": 23,
+  "end_line": 1687,
+  "end_col": 42,
+  "kind": "kwarg:text",
+  "text": "Minimum Vertices:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1696,
+  "col": 23,
+  "end_line": 1696,
+  "end_col": 33,
+  "kind": "kwarg:text",
+  "text": "UV Axis:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1702,
+  "col": 23,
+  "end_line": 1702,
+  "end_col": 30,
+  "kind": "kwarg:text",
+  "text": "From:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1706,
+  "col": 23,
+  "end_line": 1706,
+  "end_col": 28,
+  "kind": "kwarg:text",
+  "text": "To:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1724,
+  "col": 23,
+  "end_line": 1724,
+  "end_col": 32,
+  "kind": "kwarg:text",
+  "text": "Offset:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1728,
+  "col": 23,
+  "end_line": 1728,
+  "end_col": 31,
+  "kind": "kwarg:text",
+  "text": "Scale:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1732,
+  "col": 23,
+  "end_line": 1732,
+  "end_col": 32,
+  "kind": "kwarg:text",
+  "text": "Rotate:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1738,
+  "col": 23,
+  "end_line": 1738,
+  "end_col": 38,
+  "kind": "kwarg:text",
+  "text": "Vertex Group:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1744,
+  "col": 23,
+  "end_line": 1744,
+  "end_col": 32,
+  "kind": "kwarg:text",
+  "text": "UV Map:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1753,
+  "col": 39,
+  "end_line": 1753,
+  "end_col": 50,
+  "kind": "kwarg:text",
+  "text": "Thickness"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1762,
+  "col": 52,
+  "end_line": 1762,
+  "end_col": 60,
+  "kind": "kwarg:text",
+  "text": "Factor"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1764,
+  "col": 40,
+  "end_line": 1764,
+  "end_col": 54,
+  "kind": "kwarg:text",
+  "text": "Crease Edges"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1767,
+  "col": 43,
+  "end_line": 1767,
+  "end_col": 58,
+  "kind": "kwarg:text",
+  "text": "Crease Weight"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1772,
+  "col": 45,
+  "end_line": 1772,
+  "end_col": 61,
+  "kind": "kwarg:text",
+  "text": "Even Thickness"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1773,
+  "col": 49,
+  "end_line": 1773,
+  "end_col": 69,
+  "kind": "kwarg:text",
+  "text": "Relative Thickness"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1774,
+  "col": 42,
+  "end_line": 1774,
+  "end_col": 52,
+  "kind": "kwarg:text",
+  "text": "Boundary"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1775,
+  "col": 41,
+  "end_line": 1775,
+  "end_col": 59,
+  "kind": "kwarg:text",
+  "text": "Replace Original"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1777,
+  "col": 45,
+  "end_line": 1777,
+  "end_col": 62,
+  "kind": "kwarg:text",
+  "text": "Material Offset"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1781,
+  "col": 48,
+  "end_line": 1781,
+  "end_col": 58,
+  "kind": "kwarg:text",
+  "text": "Distance"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1896,
+  "col": 56,
+  "end_line": 1896,
+  "end_col": 78,
+  "kind": "kwarg:text",
+  "text": "Generate Data Layers"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1927,
+  "col": 26,
+  "end_line": 1927,
+  "end_col": 37,
+  "kind": "kwarg:text",
+  "text": "Mix Mode:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1942,
+  "col": 39,
+  "end_line": 1942,
+  "end_col": 47,
+  "kind": "kwarg:text",
+  "text": "Factor"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1951,
+  "col": 23,
+  "end_line": 1951,
+  "end_col": 38,
+  "kind": "kwarg:text",
+  "text": "Vertex Group:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1965,
+  "col": 26,
+  "end_line": 1965,
+  "end_col": 43,
+  "kind": "kwarg:text",
+  "text": "Weighting Mode:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1969,
+  "col": 36,
+  "end_line": 1969,
+  "end_col": 44,
+  "kind": "kwarg:text",
+  "text": "Weight"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1977,
+  "col": 36,
+  "end_line": 1977,
+  "end_col": 47,
+  "kind": "kwarg:text",
+  "text": "Threshold"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1996,
+  "col": 23,
+  "end_line": 1996,
+  "end_col": 41,
+  "kind": "kwarg:text",
+  "text": "Resolution Mode:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 2005,
+  "col": 26,
+  "end_line": 2005,
+  "end_col": 36,
+  "kind": "kwarg:text",
+  "text": "Texture:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 2011,
+  "col": 23,
+  "end_line": 2011,
+  "end_col": 41,
+  "kind": "kwarg:text",
+  "text": "Texture mapping:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 2022,
+  "col": 54,
+  "end_line": 2022,
+  "end_col": 69,
+  "kind": "kwarg:text",
+  "text": "Sample Radius"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 2024,
+  "col": 50,
+  "end_line": 2024,
+  "end_col": 61,
+  "kind": "kwarg:text",
+  "text": "Mid Level"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 2033,
+  "col": 23,
+  "end_line": 2033,
+  "end_col": 41,
+  "kind": "kwarg:text",
+  "text": "Resolution Mode:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 2485,
+  "col": 52,
+  "end_line": 2485,
+  "end_col": 76,
+  "kind": "kwarg:text",
+  "text": "Clear Edited Mesh Data"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 206,
+  "col": 27,
+  "end_line": 206,
+  "end_col": 36,
+  "kind": "kwarg:text",
+  "text": "Object:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 260,
+  "col": 27,
+  "end_line": 260,
+  "end_col": 42,
+  "kind": "kwarg:text",
+  "text": "Vertex Group:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 456,
+  "col": 27,
+  "end_line": 456,
+  "end_col": 35,
+  "kind": "kwarg:text",
+  "text": "Space:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 468,
+  "col": 27,
+  "end_line": 468,
+  "end_col": 36,
+  "kind": "kwarg:text",
+  "text": "Object:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 532,
+  "col": 27,
+  "end_line": 532,
+  "end_col": 34,
+  "kind": "kwarg:text",
+  "text": "Bone:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 560,
+  "col": 51,
+  "end_line": 560,
+  "end_col": 58,
+  "kind": "kwarg:text",
+  "text": "Reset"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 561,
+  "col": 54,
+  "end_line": 561,
+  "end_col": 64,
+  "kind": "kwarg:text",
+  "text": "Recenter"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 564,
+  "col": 52,
+  "end_line": 564,
+  "end_col": 60,
+  "kind": "kwarg:text",
+  "text": "Select"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 565,
+  "col": 52,
+  "end_line": 565,
+  "end_col": 60,
+  "kind": "kwarg:text",
+  "text": "Assign"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 581,
+  "col": 57,
+  "end_line": 581,
+  "end_col": 65,
+  "kind": "kwarg:text",
+  "text": "Unbind"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 581,
+  "col": 82,
+  "end_line": 581,
+  "end_col": 88,
+  "kind": "kwarg:text",
+  "text": "Bind"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 628,
+  "col": 30,
+  "end_line": 628,
+  "end_col": 41,
+  "kind": "kwarg:text",
+  "text": "Armature:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 671,
+  "col": 59,
+  "end_line": 671,
+  "end_col": 67,
+  "kind": "kwarg:text",
+  "text": "Unbind"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 673,
+  "col": 59,
+  "end_line": 673,
+  "end_col": 65,
+  "kind": "kwarg:text",
+  "text": "Bind"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 807,
+  "col": 64,
+  "end_line": 807,
+  "end_col": 86,
+  "kind": "kwarg:text",
+  "text": "Rebuild Subdivisions"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 813,
+  "col": 63,
+  "end_line": 813,
+  "end_col": 78,
+  "kind": "kwarg:text",
+  "text": "Pack External"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 817,
+  "col": 63,
+  "end_line": 817,
+  "end_col": 81,
+  "kind": "kwarg:text",
+  "text": "Save External..."
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 821,
+  "col": 30,
+  "end_line": 821,
+  "end_col": 63,
+  "kind": "kwarg:text",
+  "text": "Built without OceanSim modifier"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 937,
+  "col": 90,
+  "end_line": 937,
+  "end_col": 107,
+  "kind": "kwarg:text",
+  "text": "Particle System"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 939,
+  "col": 58,
+  "end_line": 939,
+  "end_col": 75,
+  "kind": "kwarg:text",
+  "text": "Particle System"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1043,
+  "col": 47,
+  "end_line": 1043,
+  "end_col": 54,
+  "kind": "kwarg:text",
+  "text": "Limit"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1047,
+  "col": 27,
+  "end_line": 1047,
+  "end_col": 34,
+  "kind": "kwarg:text",
+  "text": "Axis:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1053,
+  "col": 27,
+  "end_line": 1053,
+  "end_col": 39,
+  "kind": "kwarg:text",
+  "text": "Direction:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1062,
+  "col": 27,
+  "end_line": 1062,
+  "end_col": 40,
+  "kind": "kwarg:text",
+  "text": "Cull Faces:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1089,
+  "col": 27,
+  "end_line": 1089,
+  "end_col": 34,
+  "kind": "kwarg:text",
+  "text": "Lock:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1165,
+  "col": 27,
+  "end_line": 1165,
+  "end_col": 36,
+  "kind": "kwarg:text",
+  "text": "Crease:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1166,
+  "col": 51,
+  "end_line": 1166,
+  "end_col": 58,
+  "kind": "kwarg:text",
+  "text": "Inner"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1167,
+  "col": 51,
+  "end_line": 1167,
+  "end_col": 58,
+  "kind": "kwarg:text",
+  "text": "Outer"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1168,
+  "col": 49,
+  "end_line": 1168,
+  "end_col": 54,
+  "kind": "kwarg:text",
+  "text": "Rim"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1169,
+  "col": 27,
+  "end_line": 1169,
+  "end_col": 35,
+  "kind": "kwarg:text",
+  "text": "Bevel:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1172,
+  "col": 27,
+  "end_line": 1172,
+  "end_col": 35,
+  "kind": "kwarg:text",
+  "text": "Bevel:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1320,
+  "col": 59,
+  "end_line": 1320,
+  "end_col": 67,
+  "kind": "kwarg:text",
+  "text": "Unbind"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1323,
+  "col": 59,
+  "end_line": 1323,
+  "end_col": 65,
+  "kind": "kwarg:text",
+  "text": "Bind"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1362,
+  "col": 27,
+  "end_line": 1362,
+  "end_col": 34,
+  "kind": "kwarg:text",
+  "text": "Bone:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1368,
+  "col": 27,
+  "end_line": 1368,
+  "end_col": 34,
+  "kind": "kwarg:text",
+  "text": "Bone:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1402,
+  "col": 58,
+  "end_line": 1402,
+  "end_col": 66,
+  "kind": "kwarg:text",
+  "text": "Object"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1476,
+  "col": 30,
+  "end_line": 1476,
+  "end_col": 61,
+  "kind": "kwarg:text",
+  "text": "Built without Remesh modifier"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1509,
+  "col": 29,
+  "end_line": 1509,
+  "end_col": 49,
+  "kind": "kwarg:text",
+  "text": "Vertex Group Mask:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1516,
+  "col": 29,
+  "end_line": 1516,
+  "end_col": 44,
+  "kind": "kwarg:text",
+  "text": "Texture Mask:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1662,
+  "col": 58,
+  "end_line": 1662,
+  "end_col": 70,
+  "kind": "kwarg:text",
+  "text": "Mark Loose"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1663,
+  "col": 58,
+  "end_line": 1663,
+  "end_col": 71,
+  "kind": "kwarg:text",
+  "text": "Clear Loose"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1713,
+  "col": 27,
+  "end_line": 1713,
+  "end_col": 34,
+  "kind": "kwarg:text",
+  "text": "Bone:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1719,
+  "col": 27,
+  "end_line": 1719,
+  "end_col": 34,
+  "kind": "kwarg:text",
+  "text": "Bone:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 2016,
+  "col": 27,
+  "end_line": 2016,
+  "end_col": 36,
+  "kind": "kwarg:text",
+  "text": "Object:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 209,
+  "col": 27,
+  "end_line": 209,
+  "end_col": 40,
+  "kind": "kwarg:text",
+  "text": "Collection:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 433,
+  "col": 30,
+  "end_line": 433,
+  "end_col": 40,
+  "kind": "kwarg:text",
+  "text": "Delimit:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 472,
+  "col": 31,
+  "end_line": 472,
+  "end_col": 38,
+  "kind": "kwarg:text",
+  "text": "Bone:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 475,
+  "col": 27,
+  "end_line": 475,
+  "end_col": 36,
+  "kind": "kwarg:text",
+  "text": "UV Map:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 635,
+  "col": 30,
+  "end_line": 635,
+  "end_col": 45,
+  "kind": "kwarg:text",
+  "text": "Vertex Group:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 910,
+  "col": 54,
+  "end_line": 910,
+  "end_col": 67,
+  "kind": "kwarg:text",
+  "text": "Delete Bake"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1245,
+  "col": 62,
+  "end_line": 1245,
+  "end_col": 84,
+  "kind": "kwarg:text",
+  "text": "Adaptive Subdivision"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1247,
+  "col": 69,
+  "end_line": 1247,
+  "end_col": 79,
+  "kind": "kwarg:text",
+  "text": "Adaptive"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1252,
+  "col": 52,
+  "end_line": 1252,
+  "end_col": 59,
+  "kind": "kwarg:text",
+  "text": "Space"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1268,
+  "col": 31,
+  "end_line": 1268,
+  "end_col": 51,
+  "kind": "kwarg:text",
+  "text": "Final Dicing Rate:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1405,
+  "col": 86,
+  "end_line": 1405,
+  "end_col": 92,
+  "kind": "kwarg:text",
+  "text": "Bone"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1522,
+  "col": 31,
+  "end_line": 1522,
+  "end_col": 53,
+  "kind": "kwarg:text",
+  "text": "Texture Coordinates:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1526,
+  "col": 31,
+  "end_line": 1526,
+  "end_col": 45,
+  "kind": "kwarg:text",
+  "text": "Use Channel:"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1962,
+  "col": 65,
+  "end_line": 1962,
+  "end_col": 73,
+  "kind": "kwarg:text",
+  "text": "Unbind"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1962,
+  "col": 90,
+  "end_line": 1962,
+  "end_col": 96,
+  "kind": "kwarg:text",
+  "text": "Bind"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 2414,
+  "col": 69,
+  "end_line": 2414,
+  "end_col": 80,
+  "kind": "kwarg:text",
+  "text": "Bake Path"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 2435,
+  "col": 34,
+  "end_line": 2435,
+  "end_col": 56,
+  "kind": "kwarg:text",
+  "text": "Named Attributes WIP"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 439,
+  "col": 24,
+  "end_line": 439,
+  "end_col": 42,
+  "kind": "kwarg:text",
+  "text": "Face Count: {:,}"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1256,
+  "col": 61,
+  "end_line": 1256,
+  "end_col": 80,
+  "kind": "kwarg:text",
+  "text": "Target Pixel Size"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1261,
+  "col": 69,
+  "end_line": 1261,
+  "end_col": 89,
+  "kind": "kwarg:text",
+  "text": "Target Edge Length"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1530,
+  "col": 64,
+  "end_line": 1530,
+  "end_col": 72,
+  "kind": "kwarg:text",
+  "text": "Object"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 2396,
+  "col": 38,
+  "end_line": 2396,
+  "end_col": 47,
+  "kind": "kwarg:text",
+  "text": "Outputs"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 2408,
+  "col": 87,
+  "end_line": 2408,
+  "end_col": 103,
+  "kind": "kwarg:name",
+  "text": "Bake Directory"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 2411,
+  "col": 69,
+  "end_line": 2411,
+  "end_col": 82,
+  "kind": "kwarg:text",
+  "text": "Bake Target"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 2444,
+  "col": 38,
+  "end_line": 2444,
+  "end_col": 46,
+  "kind": "kwarg:text",
+  "text": "Manage"
+ },
+ {
+  "file": "modules/ui/properties_data_modifier.py",
+  "line": 1533,
+  "col": 92,
+  "end_line": 1533,
+  "end_col": 98,
+  "kind": "kwarg:text",
+  "text": "Bone"
+ },
+ {
+  "file": "modules/ui/properties_editor.py",
+  "line": 11,
+  "col": 15,
+  "end_line": 11,
+  "end_col": 26,
+  "kind": "attr:bl_label",
+  "text": "Modifiers"
+ },
+ {
+  "file": "modules/ui/sidebar.py",
+  "line": 51,
+  "col": 15,
+  "end_line": 51,
+  "end_col": 26,
+  "kind": "attr:bl_label",
+  "text": "Modifiers"
+ },
+ {
+  "file": "modules/ui/sidebar.py",
+  "line": 94,
+  "col": 15,
+  "end_line": 94,
+  "end_col": 30,
+  "kind": "attr:bl_label",
+  "text": "Vertex Groups"
+ },
+ {
+  "file": "modules/ui/sidebar.py",
+  "line": 115,
+  "col": 15,
+  "end_line": 115,
+  "end_col": 27,
+  "kind": "attr:bl_label",
+  "text": "Attributes"
+ },
+ {
+  "file": "modules/ui/sidebar.py",
+  "line": 75,
+  "col": 55,
+  "end_line": 75,
+  "end_col": 62,
+  "kind": "kwarg:text",
+  "text": "Prefs"
+ },
+ {
+  "file": "modules/ui/sidebar.py",
+  "line": 85,
+  "col": 30,
+  "end_line": 85,
+  "end_col": 48,
+  "kind": "kwarg:text",
+  "text": "No active object"
+ },
+ {
+  "file": "modules/ui/sidebar.py",
+  "line": 87,
+  "col": 30,
+  "end_line": 87,
+  "end_col": 49,
+  "kind": "kwarg:text",
+  "text": "Wrong object type"
+ },
+ {
+  "file": "modules/ui/ui_common.py",
+  "line": 45,
+  "col": 23,
+  "end_line": 45,
+  "end_col": 29,
+  "kind": "kwarg:text",
+  "text": "Edit"
+ },
+ {
+  "file": "modules/ui/ui_common.py",
+  "line": 51,
+  "col": 23,
+  "end_line": 51,
+  "end_col": 33,
+  "kind": "kwarg:text",
+  "text": "Generate"
+ },
+ {
+  "file": "modules/ui/ui_common.py",
+  "line": 58,
+  "col": 23,
+  "end_line": 58,
+  "end_col": 31,
+  "kind": "kwarg:text",
+  "text": "Deform"
+ },
+ {
+  "file": "modules/ui/vertex_groups_ui.py",
+  "line": 37,
+  "col": 56,
+  "end_line": 37,
+  "end_col": 64,
+  "kind": "kwarg:text",
+  "text": "Assign"
+ },
+ {
+  "file": "modules/ui/vertex_groups_ui.py",
+  "line": 38,
+  "col": 61,
+  "end_line": 38,
+  "end_col": 69,
+  "kind": "kwarg:text",
+  "text": "Remove"
+ },
+ {
+  "file": "modules/ui/vertex_groups_ui.py",
+  "line": 41,
+  "col": 56,
+  "end_line": 41,
+  "end_col": 64,
+  "kind": "kwarg:text",
+  "text": "Select"
+ },
+ {
+  "file": "modules/ui/vertex_groups_ui.py",
+  "line": 42,
+  "col": 58,
+  "end_line": 42,
+  "end_col": 68,
+  "kind": "kwarg:text",
+  "text": "Deselect"
+ },
+ {
+  "file": "modules/ui/vertex_groups_ui.py",
+  "line": 44,
+  "col": 71,
+  "end_line": 44,
+  "end_col": 79,
+  "kind": "kwarg:text",
+  "text": "Weight"
+ }
+]
